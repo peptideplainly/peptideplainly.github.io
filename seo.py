@@ -1,14 +1,14 @@
 """SEO polish: short titles (<=70 chars), trimmed meta descriptions (<=155), JSON-LD for Peptides 101, Glossary, About."""
 TITLE_FIX={
-"index.html":"Peptide Plainly: retatrutide, tirzepatide, BPC-157 & more, explained",
-"peptides/index.html":"Peptide guides: semaglutide, tirzepatide, retatrutide, BPC-157 & more",
-"peptides/bpc-157.html":"BPC-157: benefits, research & what it's used for | Peptide Plainly",
+"index.html":"Peptide Plainly: retatrutide, BPC-157 & more, explained",
+"peptides/index.html":"Peptide guides: semaglutide, retatrutide, BPC-157 & more",
+"peptides/bpc-157.html":"BPC-157: benefits, research & uses | Peptide Plainly",
 "peptides/tb-500.html":"TB-500 (thymosin beta-4): benefits & research | Peptide Plainly",
 "peptides/ghk-cu.html":"GHK-Cu copper peptide: skin benefits & research | Peptide Plainly",
-"peptides/collagen-peptides.html":"Collagen peptides: skin results & how to take them | Peptide Plainly",
+"peptides/collagen-peptides.html":"Collagen peptides: skin results & how to take them",
 "peptides/tesamorelin.html":"Tesamorelin (Egrifta): belly-fat results, benefits & label dosing",
-"peptides/cjc-1295-ipamorelin.html":"CJC-1295 & ipamorelin: GH stack benefits & research | Peptide Plainly",
-"peptides/mots-c.html":"MOTS-c, the 'exercise' peptide: benefits & research | Peptide Plainly",
+"peptides/cjc-1295-ipamorelin.html":"CJC-1295 & ipamorelin: GH stack benefits & research",
+"peptides/mots-c.html":"MOTS-c, the 'exercise' peptide: benefits & research",
 "peptides/pt-141.html":"PT-141 (bremelanotide, Vyleesi): results & how to take it",
 "peptides/semax.html":"Semax nasal brain peptide: benefits & research | Peptide Plainly",
 }

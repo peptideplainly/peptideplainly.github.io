@@ -172,7 +172,7 @@ B2_EXCITE={
 }
 B2_TITLES={"peptides/epitalon.html":"Epitalon: telomere longevity peptide research & status","peptides/selank.html":"Selank: the calming nasal peptide, research & status",
 "peptides/kpv.html":"KPV peptide: gut & inflammation research, status & FAQs","peptides/kisspeptin.html":"Kisspeptin: the libido peptide trials, status & FAQs",
-"peptides/cagrilintide.html":"Cagrilintide & CagriSema: −20.4% results, side effects & status","peptides/elamipretide.html":"SS-31 (elamipretide, Forzinity): approval, dosing & research",
+"peptides/cagrilintide.html":"Cagrilintide & CagriSema: −20.4% results & status","peptides/elamipretide.html":"SS-31 (elamipretide, Forzinity): approval, dosing & research",
 "peptides/bpc-157-tb-500-stack.html":"BPC-157 + TB-500 stack: what the research really shows"}
 PEP3.update(B2_PEP); X3.update(B2_X); META3.update(B2_META); EXCITE3.update(B2_EXCITE); TITLES3.update(B2_TITLES)
 QH3={"bpc-157-tb-500-stack":("What is the BPC-157 + TB-500 stack?","Are BPC-157 and TB-500 FDA-approved?"),
