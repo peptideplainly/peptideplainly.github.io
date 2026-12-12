@@ -105,6 +105,8 @@ def _next_fri():
         return _first_fri_on_or_after(latest+_dt.timedelta(days=1))
     return cand
 _nf=_next_fri(); NEXT_TXT=f"Friday, {_nf.strftime('%b')} {_nf.day}" if _nf.weekday()==4 else f"{_nf.strftime('%A, %b')} {_nf.day}"
+NEXT_TBD=True  # set False (or set NEXT_ISSUE) once the next send date is confirmed
+if NEXT_TBD: NEXT_TXT="coming soon. Subscribe to get it first."
 NEXT_LINE=f'<p class="next-issue"><strong>Next issue:</strong> {NEXT_TXT}</p>'
 if CUR:
     _body=_md.markdown(CUR["md"],extensions=["extra","nl2br"])
