@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-15 (retire calculator + source guide)
+- Removed the peptide calculator (and its old units-calculator URL) and the lab-report/source guide, plus every promo link to them. The three old URLs are redirect stubs to /peptides/ (meta refresh, canonical, noindex, JS fallback), not in the sitemap or llms.txt.
+
 ## 2026-10-18 — Batch 3c: remaining pages
 - Light punch-up: Glossary, Why-so-confusing, Semaglutide vs tirzepatide, Compounded vs brand (lead only; Katz wording untouched), Retatrutide side effects and FDA status. Investigational wording and not-head-to-head caveats kept. Sent newsletter issue untouched.
 

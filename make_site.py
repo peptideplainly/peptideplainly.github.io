@@ -49,7 +49,7 @@ def page(path,title,desc,body,schema=(),root=None,robots=""):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{url}"><meta name="theme-color" content="#111214">{robots and f'<meta name="robots" content="{robots}">'}
 <meta property="og:type" content="website"><meta property="og:site_name" content="Sun &amp; Steak"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}/{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{html.escape(title)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(title)}"><meta name="twitter:description" content="{html.escape(desc)}"><meta name="twitter:image" content="{BASE}/{og}">
-<script>document.documentElement.classList.add("js")</script>{FONTS}{gc_pre}<link rel="stylesheet" href="{root}style.css?v=42">{ld(schema)}<script data-goatcounter="https://peptideplainly.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body class="sec-{sec}" style="{style}">
+<script>document.documentElement.classList.add("js")</script>{FONTS}{gc_pre}<link rel="stylesheet" href="{root}style.css?v=43">{ld(schema)}<script data-goatcounter="https://peptideplainly.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></head><body class="sec-{sec}" style="{style}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top"><div class="nav-in"><a class="brand" href="{root}index.html">{LOGO.replace("@@ROOT@@",root)}<span>Sun <b>&amp; Steak</b></span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button><nav id="mainnav" aria-label="Main"><details class="dd"><summary>Topics</summary><div class="dd-panel">{dd}</div></details>{nav}<a class="nav-sub" href="https://peptideplainly.beehiiv.com/subscribe" data-goatcounter-click="signup-cta" rel="noopener">Get the Friday email</a></nav></div></header>
 <main id="main">{banner}{sub}{body}</main>
@@ -359,12 +359,13 @@ import sponsor; from newpages import CALC as _CALC; SPONSORED=sponsor.apply(page
 import renpho; AFFILIATE=renpho.apply(pages)
 import extras3; extras3.wire3(pages)
 seo.check(pages)
+import retire; retire.prune(pages)
 # ---- OG cards: manifest for scripts/og.py; wire og:image only where the PNG exists ----
 CARDS={}
 for _s in PEP:
     _bk,_bt=X[_s]["badge"]; CARDS[f"peptides/{_s}.html"]=dict(card=_s,kicker=CATS[META[_s][0]],title=PEP[_s][0],sub=EXCITE[_s][2],badge=_bk,badge_t=_bt,hot=_s=="retatrutide")
 CARDS["glp1-comparison.html"]=dict(card="glp1-comparison",kicker="Spotlight · weight loss",title="Semaglutide vs tirzepatide vs retatrutide vs orforglipron",sub="The big four GLP-1s, side by side.",badge="",badge_t="",hot=False)
-CARDS.update(newpages.CARDS); CARDS.update(newpages2.CARDS); CARDS.update(newpages3.CARDS); CARDS.update(fdalist.CARDS); CARDS.update(news4.CARDS); CARDS.update(tracker.CARDS); CARDS.update(_wl.CARDS)
+CARDS.update(newpages.CARDS); CARDS.update(newpages2.CARDS); CARDS.update(newpages3.CARDS); CARDS.update(fdalist.CARDS); CARDS.update(news4.CARDS); CARDS.update(tracker.CARDS); CARDS.update(_wl.CARDS); retire.prune_cards(CARDS)
 (P/"og").mkdir(exist_ok=True); (P/"og"/"cards.json").write_text(json.dumps(CARDS,ensure_ascii=False,indent=1))
 for _p,_c in CARDS.items():
     if (P/"og"/f"{_c['card']}.jpg").exists(): OG_IMG[_p]=f"og/{_c['card']}.jpg"
@@ -397,7 +398,7 @@ _sent={i["stem"] for i in SENT}
 for h in (P/"issues").glob("issue-*.html"):
     if h.stem not in _sent: h.unlink()
 for st in _sent: (P/"issues"/f"{st}.html").write_text(_stub.replace("../newsletter.html",f"../newsletter/issue-{int(st.split('-')[1]):03d}.html").replace(BASE+"/newsletter.html",f"{BASE}/newsletter/issue-{int(st.split('-')[1]):03d}.html"))
-(P/newpages.OLD_CALC).write_text(newpages.OLD_CALC_HTML)
+retire.stubs(P)
 urls=list(pages)+["about.html"]
 (P/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{BASE}/{u}</loc><lastmod>{LASTMOD}</lastmod></url>\n".replace("/index.html","/") for u in urls)+"</urlset>\n")
 # IndexNow key file (served at /<key>.txt). Ping with: python3 scripts/indexnow.py  (needs Tegan OK)
@@ -411,6 +412,12 @@ LL=["# Sun & Steak","","> New-age wellness for everyone, sourced and in plain En
 LL[LL.index("## Start here"):LL.index("## Start here")]=["## Sun & Steak sections"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in topics.LLMS]+[""]
 LL[LL.index("## Start here"):LL.index("## Start here")]=["## Featured: the GLP-1 weight-loss guides","Our most popular guides. Retatrutide is the hottest one right now."]+[f"- [{glp1cmp.TITLE}]({BASE}/glp1-comparison.html): {glp1cmp.DESC}"]+[f"- [{GLP1_TITLE[s]}]({BASE}/peptides/{s}.html): {X[s]['badge'][1]}. {PEP[s][1]}" for s in GLP1]+[""]
 for slug,(name,desc,*_) in PEP.items(): LL.append(f"- [{X[slug]['h1']}]({BASE}/peptides/{slug}.html): {X[slug]['badge'][1]}. {desc}")
-LL+=["","## Tools & buyer guides"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in newpages.LLMS+newpages2.LLMS+newpages3.LLMS+fdalist.LLMS+news4.LLMS+tracker.LLMS+_wl.LLMS]
+LL+=["","## More guides"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in newpages.LLMS+newpages2.LLMS+newpages3.LLMS+fdalist.LLMS+news4.LLMS+tracker.LLMS+_wl.LLMS]
 LL+=["","## Newsletter (free, every Friday)"]+([f"- [Latest issue]({BASE}/newsletter.html): Issue #{CUR['n']}, week of {CUR['date']}"]+([f"- Next issue: {NEXT_TXT}"] if NEXT_TXT else []) if CUR else [])+["- Subscribe: https://peptideplainly.beehiiv.com/subscribe","",f"## About\n- [About & medical disclaimer]({BASE}/about.html)",f"- [Advertise with us]({BASE}/advertise.html): sponsor the guides or the Friday newsletter (always labeled Sponsored)"]
-(P/"llms.txt").write_text(__import__("nodose").fix_text("\n".join(LL)+"\n"))
+(P/"llms.txt").write_text(retire.fix_text(__import__("nodose").fix_text("\n".join(LL)+"\n")))
+# ---- retired pages: strip every promo link/CTA from all written HTML (final pass) ----
+for _f in P.rglob("*.html"):
+    _rel=str(_f.relative_to(P))
+    if _rel.split("/")[0] in ("growth","social","drafts",".git","node_modules"): continue
+    _s=_f.read_text(); _n=retire.fix(_rel,_s)
+    if _n!=_s: _f.write_text(_n)

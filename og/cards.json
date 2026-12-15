@@ -206,24 +206,6 @@
   "badge_t": "Investigational · not approved",
   "hot": true
  },
- "peptide-reconstitution-calculator.html": {
-  "card": "peptide-calculator",
-  "kicker": "Free tool · math only",
-  "title": "Peptide reconstitution calculator",
-  "sub": "Vial mg + water mL → concentration, mL, units.",
-  "badge": "",
-  "badge_t": "",
-  "hot": false
- },
- "how-to-tell-if-a-peptide-source-is-legit.html": {
-  "card": "legit-source",
-  "kicker": "Lab report guide",
-  "title": "How to check a peptide lab report",
-  "sub": "COAs, HPLC purity, mass spec and red flags.",
-  "badge": "",
-  "badge_t": "",
-  "hot": false
- },
  "semaglutide-vs-tirzepatide.html": {
   "card": "semaglutide-vs-tirzepatide",
   "kicker": "Head-to-head · weight loss",
