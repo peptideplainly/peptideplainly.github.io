@@ -7,7 +7,6 @@ REGULAR_LINKS={
  "founding-partner-bundle":("$700/mo","https://buy.stripe.com/5kQ7sK9zG3zVgBG0okafS06"),
 }
 BANNER="Founding rates: 2 founding sponsors booked, 3 of 5 founding spots left, through Dec 31, 2026"
-CALC="peptide-reconstitution-calculator.html"
 PACKAGES=[
  ("newsletter-feature","Newsletter Feature","$99","$150",None,
   ["One Friday issue","Sole sponsor of that issue","Your logo","50–80 words of copy","One link","Click report"],

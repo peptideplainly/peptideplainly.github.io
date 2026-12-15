@@ -5,11 +5,11 @@ TITLE_FIX={
 "peptides/bpc-157.html":"BPC-157: benefits, research & uses | Sun & Steak",
 "peptides/tb-500.html":"TB-500 (thymosin beta-4): benefits & research | Sun & Steak",
 "peptides/ghk-cu.html":"GHK-Cu copper peptide: skin benefits & research | Sun & Steak",
-"peptides/collagen-peptides.html":"Collagen peptides: skin results & how to take them",
-"peptides/tesamorelin.html":"Tesamorelin (Egrifta): belly-fat results, benefits & label dosing",
+"peptides/collagen-peptides.html":"Collagen peptides: skin results & evidence",
+"peptides/tesamorelin.html":"Tesamorelin (Egrifta): belly-fat results, benefits",
 "peptides/cjc-1295-ipamorelin.html":"CJC-1295 & ipamorelin: GH stack benefits & research",
 "peptides/mots-c.html":"MOTS-c, the 'exercise' peptide: benefits & research",
-"peptides/pt-141.html":"PT-141 (bremelanotide, Vyleesi): results & how to take it",
+"peptides/pt-141.html":"PT-141 (bremelanotide, Vyleesi): results & evidence",
 "peptides/semax.html":"Semax nasal brain peptide: benefits & research | Sun & Steak",
 }
 DESC_FIX={

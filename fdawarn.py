@@ -26,7 +26,7 @@ def page(BASE,ORG,DISC):
 <h2 id="fda-resources">FDA resources on fake and unapproved GLP-1s</h2><ul>
 <li>{a(F.FDA_C,"FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss")}: counterfeit and fraudulent products, and why retatrutide and cagrilintide can't be compounded.</li>
 <li>{a("https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters","FDA Warning Letters database")}: search any company by name.</li>
-<li>Checking a product's paperwork? See <a href="how-to-tell-if-a-peptide-source-is-legit.html">how to check a lab report</a>.</li></ul>
+</ul>
 <p>Status changes live on our <a href="peptide-fda-status-tracker.html">FDA status tracker</a>.</p>
 {signup("signup-warnings")}
 <h2 id="faq">FAQ</h2>{faqh(FAQ)}{DISC}</article>'''
@@ -38,8 +38,7 @@ def add(pages,BASE,ORG,DISC):
     pages[P]=page(BASE,ORG,DISC)
     from newpages2 import sub
     sub(pages,"peptide-fda-status-tracker.html",'<h2 id="status">',f'<p class="calc-callout"><strong>Enforcement:</strong> <a href="{P}">FDA warning letters to peptide sellers</a>, quoted and linked.</p><h2 id="status">')
-    sub(pages,"how-to-tell-if-a-peptide-source-is-legit.html",'<h2 id="fda-tools">',f'<p class="calc-callout"><strong>What FDA has said:</strong> <a href="{P}">warning letters to "research use only" peptide sellers</a>.</p><h2 id="fda-tools">')
-    h2='<section class="wide"><h2>Tools &amp; buyer guides</h2></section>'
+    h2='<section class="wide"><h2>Latest guides</h2></section>'
     sub(pages,"peptides/index.html",h2,h2+f'<section class="wide two" aria-label="FDA warning letters"><a class="tile" href="../{P}"><h3>FDA warning letters</h3><p>What FDA told peptide sellers, quoted and linked.</p></a></section>')
 LLMS=[("Peptide recalls and FDA warning letters",P,"FDA warning letters to online peptide sellers, quoted exactly with fda.gov links; recalls section lists only fda.gov-verified items.")]
 CARDS={P:dict(card="fda-warning-letters",kicker="Enforcement watch · FDA",title="Peptide FDA warning letters",sub="What FDA told sellers, quoted and linked.",badge="",badge_t="",hot=False)}

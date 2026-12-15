@@ -1,7 +1,6 @@
 """Batch 3 sitewide tone pass (Oct 18, 2026): bold headlines, general-audience framing, one-line safety notes,
 trimmed regulatory copy. Facts only from sources already cited on each page (or linked here)."""
 from extras import pm
-LEGIT="../how-to-tell-if-a-peptide-source-is-legit.html"
 FDA_RISK="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks"
 WADA='<a href="https://www.wada-ama.org/en/prohibited-list" rel="noopener">WADA</a>'
 JUL26="https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026"
@@ -9,7 +8,7 @@ VOTES="https://www.peptides.media/updates/pcac-july-2026-vote-results"
 COSM="https://www.fda.gov/cosmetics/cosmetics-laws-regulations/fda-authority-over-cosmetics-how-cosmetics-are-not-fda-approved-are-fda-regulated"
 DSUP="https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements"
 def line(risks,status="Not FDA-approved; sold for research only."):
-    return f'<p class="safety-line"><strong>{status}</strong> Known risks: {risks}. <a href="{LEGIT}">How to check a lab report.</a></p>'
+    return f'<p class="safety-line"><strong>{status}</strong> Known risks: {risks}.</p>'
 def nodose(extra=""):
     return f'<h2 id="dosing">Dosage</h2><p>There\'s <strong>no established human dose</strong>, so we don\'t list one.{(" "+extra) if extra else ""}</p>'
 VOTE=f'In July 2026 an FDA advisory committee voted to recommend allowing it in pharmacy compounding (<a href="{JUL26}" rel="noopener">FDA meeting page</a>; <a href="{VOTES}" rel="noopener">vote report</a>). The vote is non-binding.'
@@ -41,7 +40,7 @@ DOSE={
 H1={
 "semaglutide":"Semaglutide (Ozempic, Wegovy): the GLP-1 that started the weight-loss revolution",
 "tirzepatide":"Tirzepatide (Mounjaro, Zepbound): the shot that beat semaglutide head-to-head",
-"orforglipron":"Orforglipron (Foundayo): the no-needle GLP-1 pill, results & how to take it",
+"orforglipron":"Orforglipron (Foundayo): the no-needle GLP-1 pill, results & evidence",
 "bpc-157":"BPC-157: the cult recovery peptide, and what the research shows",
 "tb-500":"TB-500 (thymosin beta-4): the repair peptide athletes swear by",
 "ghk-cu":"GHK-Cu: the copper peptide behind glowing-skin routines",

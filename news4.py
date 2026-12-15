@@ -2,6 +2,7 @@
 from urllib.parse import quote
 from newpages import faqld,faqh,crumbs,signup,SUB
 import newpages2
+import share as _share
 def a(u,t): return f'<a href="{u}" rel="noopener">{t}</a>'
 NSWP="nsw-peptide-emergency-department-surge.html"
 BPCP="bpc-157-compounding-fda-interim-policy.html"
@@ -23,12 +24,9 @@ FRDOC="https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforceme
 REGDOC="https://www.regulations.gov/document/HHS-OASH-2026-0496-0002"
 NBC="https://www.nbcnews.com/health/health-news/rfk-jr-takes-shortcut-make-peptides-widely-available-rcna606133"
 DOCKET="https://www.regulations.gov/docket/HHS-OASH-2026-0496"
-LEGIT="how-to-tell-if-a-peptide-source-is-legit.html"
 FDAL="fda-approved-peptides-list.html"
 def share(url,txt,slug,label,pitch):
-    s=newpages2.SHARE.replace(quote(newpages2.SHARE_URL,safe=''),quote(url,safe='')).replace(newpages2.SHARE_URL,url)
-    T=newpages2.SHARE_TXT; s=s.replace(quote(T),quote(txt)).replace(T,txt)
-    return s.replace("Share this calculator",label).replace("Know someone mixing up mg, mL and units? Send them the math.",pitch).replace("share-calc-",f"share-{slug}-")
+    return _share.block(url,txt,slug,label,pitch)
 def nav(items,sig):
     li="".join(f'<li><a href="{h}" data-goatcounter-click="next-{sig}-{k}"><strong>{t}</strong><span>{d}</span></a></li>' for h,k,t,d in items)
     return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{sig}-signup" rel="noopener"><strong>Get the Friday email</strong><span>Wellness research for everyone, sourced, free, in five minutes.</span></a></li></ul></nav>'
@@ -64,9 +62,9 @@ def nsw(BASE,ORG,DISC):
 <li><strong>"Retatrutide" means the label, not a lab test.</strong> Nobody verified what was in the vials.</li></ul>
 <h2 id="us">What it means if you're in the US</h2>
 <p>Retatrutide isn't approved in Australia or the US. Lilly plans to submit it to the FDA in Q1 2027 (<a href="peptides/retatrutide-fda-approval-status.html">our tracker</a>). What's sold online as "retatrutide" is a research chemical with no FDA quality checks. Wondering what is approved? See our <a href="{FDAL}">FDA-approved peptides list</a>.</p>
-<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: GI effects, chest pain, allergic reactions and reported kidney and liver injury in the NSW data ({a(REP,"NSW Health")}; {a(MR,"NSW Government")}). <a href="{LEGIT}">How to check a lab report</a>.</p>
+<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: GI effects, chest pain, allergic reactions and reported kidney and liver injury in the NSW data ({a(REP,"NSW Health")}; {a(MR,"NSW Government")}).</p>
 <p class="fine">Also covered by {a(AUSDOC,"AusDoc")}, the {a(NH,"Newcastle Herald")} and {a(ABC,"ABC News")}.</p>
-{nav([("peptides/retatrutide-side-effects.html","se","Retatrutide side effects","What the trials found, plainly."),("peptides/retatrutide-fda-approval-status.html","status","Retatrutide release date","FDA status and every phase 3 readout."),(LEGIT,"legit","How to check a lab report","How to read a COA and spot the red flags."),(BPCP,"bpc","BPC-157 and the HHS peptide policy","Where the FDA's interim peptide policy stands.")],"nsw")}
+{nav([("peptides/retatrutide-side-effects.html","se","Retatrutide side effects","What the trials found, plainly."),("peptides/retatrutide-fda-approval-status.html","status","Retatrutide release date","FDA status and every phase 3 readout."),(BPCP,"bpc","BPC-157 and the HHS peptide policy","Where the FDA's interim peptide policy stands.")],"nsw")}
 {signup("signup-nsw")}
 {share(BASE+"/"+NSWP,"Peptide ER visits in NSW went from 5 a month to 217. Retatrutide was mentioned in 833 of 1,180. The numbers, plainly","nsw","Share this story","Know someone buying retatrutide online? Send them the numbers.")}
 <h2 id="faq">NSW peptide surge FAQ</h2>{faqh(NSW_FAQ)}{DISC}</article>'''
@@ -132,7 +130,7 @@ def bpc(BASE,ORG,DISC):
 <p>Telehealth company <strong>Hims &amp; Hers</strong> has said it plans to offer peptides if regulations permit ({a(REU,"Reuters")}). Peptides have also been promoted by HHS Secretary Robert F. Kennedy Jr. ({a(REU,"Reuters")}).</p>
 <h2 id="next">What happens next</h2>
 <p>Comments close Nov 13, 2026. HHS can revisit the policy at any time, and FDA's future rulemakings "may propose" adding some or all of the six to the 503A bulks list. We track changes on our <a href="peptide-fda-status-tracker.html">FDA status tracker</a>.</p>
-<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: not well studied in people (mostly animal studies); FDA cites immunogenicity, impurity and limited-safety-data concerns ({a(SAFE,"FDA")}). <a href="{LEGIT}">How to check a lab report</a>.</p>
+<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: not well studied in people (mostly animal studies); FDA cites immunogenicity, impurity and limited-safety-data concerns ({a(SAFE,"FDA")}).</p>
 {nav([("peptides/bpc-157.html","bpc","BPC-157 guide","The research, plainly."),("peptides/bpc-157-tb-500-stack.html","stack","BPC-157 + TB-500 stack","What the 'Wolverine' stack research says."),(FDAL,"fda","FDA-approved peptides list","Approved, compoundable or research-only?"),(NSWP,"nsw","NSW peptide ER surge","5 visits a month to 217.")],"bpcpol")}
 {signup("signup-bpcpol")}
 {share(BASE+"/"+BPCP,"BPC-157 and the HHS peptide compounding policy: what it does and doesn\'t do, with sources","bpcpol","Share this explainer","Know someone who thinks BPC-157 is already legal to compound? Send them this.")}
@@ -148,9 +146,9 @@ def add(pages,BASE,ORG,DISC):
 def wire(pages):
     from newpages2 import sub
     tile=lambda R:f'<section class="wide two" aria-label="Peptide news"><a class="tile" href="{R}{NSWP}"><h3>NSW peptide ER surge</h3><p>5 visits a month to 217. Retatrutide in 833.</p></a><a class="tile" href="{R}{BPCP}"><h3>BPC-157 and the HHS peptide policy</h3><p>Published Oct 30: six peptides.</p></a></section>'
-    h='<section class="wide"><div class="sec-head"><h2>Trending tools &amp; guides</h2></div></section>'
+    h='<section class="wide"><div class="sec-head"><h2>Trending guides</h2></div></section>'
     sub(pages,"index.html",h,h+tile(""))
-    h2='<section class="wide"><h2>Tools &amp; buyer guides</h2></section>'
+    h2='<section class="wide"><h2>Latest guides</h2></section>'
     sub(pages,"peptides/index.html",h2,h2+tile("../"))
     N='<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>'
     li=lambda R,p,k,t,d:f'<li><a href="{R}{p}" data-goatcounter-click="next-{k}"><strong>{t}</strong><span>{d}</span></a></li>'
@@ -164,7 +162,6 @@ def wire(pages):
     co=lambda html:f'<p class="calc-callout">{html}</p>'+D
     for s in ("retatrutide-side-effects","retatrutide-fda-approval-status"):
         sub(pages,f"peptides/{s}.html",D,co(f'<strong>New:</strong> NSW Health counted 1,180 peptide-linked ER visits, with retatrutide mentioned in 833. <a href="../{NSWP}" data-goatcounter-click="{s}-to-nsw">See the numbers</a>.'))
-    sub(pages,LEGIT,D,co(f'<strong>Why it matters:</strong> <a href="{NSWP}" data-goatcounter-click="legit-to-nsw">peptide ER visits in NSW went from 5 a month to 217</a>. And <a href="{BPCP}" data-goatcounter-click="legit-to-bpcpol">BPC-157 and the HHS peptide policy</a>'))
 LLMS=[("NSW peptide ER surge",NSWP,"NSW Health surveillance: 1,180 ED presentations mentioning unapproved peptides (Jul 2025–Sep 2026), retatrutide in 833, with caveats and sources."),
       ("BPC-157 and the HHS peptide policy",BPCP,"HHS's 503A peptide enforcement-discretion policy (FR doc 2026-22192, docket HHS-OASH-2026-0496): cleared OIRA Oct 27, published Oct 30, 2026 (91 FR 68526); covers BPC-157, epitalon, KPV, MOTS-c, semax, TB-500 (Appendix A); comments close Nov 13, 2026; who it covers, what it doesn't do.")]
 CARDS={NSWP:dict(card="nsw-peptide-surge",kicker="News · Australia",title="Peptide ER visits: 5 a month to 217",sub="NSW Health data: retatrutide mentioned in 833 of 1,180.",badge="",badge_t="",hot=True),

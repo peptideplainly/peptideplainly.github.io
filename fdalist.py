@@ -2,6 +2,7 @@
 from urllib.parse import quote
 from newpages import faqld,faqh,crumbs,signup,SUB
 import newpages2
+import share as _share
 from extras3 import FORZ,PCAC_VOTES,PCAC_OCT24,PCAC_JUL26
 P="fda-approved-peptides-list.html"
 URL="https://sunandsteak.com/"+P
@@ -60,11 +61,7 @@ FAQ=[
 ("What is the FDA's interim peptide compounding policy?",f'A notice titled "Interim Access Policy for Compounding Using Certain Peptides" (RIN 0910-ZD94) reached White House review on Oct 14, 2026 ({a(RIN,"OIRA EO 12866 review entry, reginfo.gov")}). It hasn\'t appeared in the Unified Agenda or the Federal Register, isn\'t in effect, and its details aren\'t public yet.'),
 ]
 def share():
-    s=newpages2.SHARE.replace(newpages2.SHARE_URL,URL)
-    s=s.replace(quote(newpages2.SHARE_URL,safe=''),quote(URL,safe=''))
-    T=newpages2.SHARE_TXT; NT="Which peptides are actually FDA-approved? The plain list, with a source for every row"
-    s=s.replace(quote(T),quote(NT)).replace(T,NT)
-    return s.replace("Share this calculator","Share this list").replace("Know someone mixing up mg, mL and units? Send them the math.","Know someone who thinks BPC-157 is FDA-approved? Send them the list.").replace("share-calc-","share-fda-")
+    return _share.block(URL,"Which peptides are actually FDA-approved? The plain list, with a source for every row","fda","Share this list","Know someone who thinks BPC-157 is FDA-approved? Send them the list.")
 def page(BASE,ORG,DISC):
     body=f'''<article class="issue"><p class="crumbs"><a href="index.html">Home</a> / <a href="peptides/index.html">Peptide guides</a> / FDA-approved peptides list</p>
 <h1>FDA-approved peptides: the real list</h1>
@@ -78,7 +75,7 @@ def page(BASE,ORG,DISC):
 <h2 id="research">Research-only peptides</h2>
 <p>None of these is an FDA-approved drug. The column on the right is what FDA's compounding lists say.</p>
 <div class="table-wrap"><table class="compare"><caption class="sr">Research-only peptides and their FDA compounding status</caption><thead><tr><th scope="col">Compound</th><th scope="col">Status</th><th scope="col">Can it be compounded? (FDA source)</th></tr></thead><tbody>{"".join(f'<tr><th scope="row">{nm(n,l)}</th><td>{RO}</td><td>{c}</td></tr>' for n,l,c in RESEARCH)}</tbody></table></div>
-<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: not well studied in people; FDA cites immunogenicity, impurity and limited-safety-data concerns for several of these ({a(SAFE,"FDA")}). <a href="how-to-tell-if-a-peptide-source-is-legit.html">How to check a lab report</a>.</p>
+<p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: not well studied in people; FDA cites immunogenicity, impurity and limited-safety-data concerns for several of these ({a(SAFE,"FDA")}).</p>
 <h2 id="whats-next">What could change next</h2>
 <ul><li><strong>The July 2026 PCAC votes.</strong> FDA's compounding advisory committee voted to recommend BPC-157, KPV, TB-500, MOTS-c, Semax and epitalon for the 503A list ({a(PCAC_JUL26,"FDA meeting page")}; {a(PCAC_VOTES,"vote report")}). The votes are advice. FDA hasn't added any of them yet.</li>
 <li><strong>An interim access policy.</strong> FDA sent "Interim Access Policy for Compounding Using Certain Peptides" (RIN 0910-ZD94) to White House review on Oct 14, 2026 ({a(RIN,"OIRA EO 12866 review entry, reginfo.gov")}). It hasn't appeared in the Unified Agenda or the Federal Register, isn't in effect, and which peptides it covers isn't public.</li>
@@ -86,7 +83,6 @@ def page(BASE,ORG,DISC):
 <li><strong>Retatrutide.</strong> Lilly plans to submit to FDA in Q1 2027. Track it on our <a href="peptides/retatrutide-fda-approval-status.html">retatrutide FDA status page</a>.</li></ul>
 <nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>
 <li><a href="compounded-vs-brand-semaglutide-tirzepatide.html" data-goatcounter-click="next-fda-cb"><strong>Compounded or brand-name?</strong><span>How to tell what's in your box in two minutes.</span></a></li>
-<li><a href="how-to-tell-if-a-peptide-source-is-legit.html" data-goatcounter-click="next-fda-legit"><strong>How to check a lab report</strong><span>How to read a COA and spot the red flags.</span></a></li>
 <li><a href="semaglutide-vs-tirzepatide.html" data-goatcounter-click="next-fda-vs"><strong>Semaglutide vs tirzepatide</strong><span>Who won the head-to-head.</span></a></li>
 <li><a href="{SUB}" data-goatcounter-click="next-fda-signup" rel="noopener"><strong>Get the Friday email</strong><span>We'll tell you the moment FDA moves on any of these.</span></a></li></ul></nav>
 {signup("signup-fda")}
@@ -103,9 +99,9 @@ def add(pages,BASE,ORG,DISC): pages[P]=page(BASE,ORG,DISC)
 def wire(pages):
     from newpages2 import sub
     tile=lambda R:f'<section class="wide two" aria-label="FDA status"><a class="tile" href="{R}{P}"><h3>FDA-approved peptides list</h3><p>Approved, compoundable or research-only? Every row sourced.</p></a></section>'
-    h='<section class="wide"><div class="sec-head"><h2>Trending tools &amp; guides</h2></div></section>'
+    h='<section class="wide"><div class="sec-head"><h2>Trending guides</h2></div></section>'
     sub(pages,"index.html",h,h+tile(""))
-    h2='<section class="wide"><h2>Tools &amp; buyer guides</h2></section>'
+    h2='<section class="wide"><h2>Latest guides</h2></section>'
     sub(pages,"peptides/index.html",h2,h2+tile("../"))
 LLMS=[("FDA-approved peptides list",P,"Which peptides are FDA-approved (semaglutide, tirzepatide, tesamorelin, bremelanotide, elamipretide, oxytocin, hCG...), which can be compounded, and which are research-only (BPC-157, TB-500, GHK-Cu...), with FDA sources.")]
 CARDS={P:dict(card="fda-approved-peptides",kicker="Status check · FDA",title="FDA-approved peptides: the real list",sub="Approved, compoundable or research-only? Every row sourced.",badge="",badge_t="",hot=True)}

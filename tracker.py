@@ -77,7 +77,7 @@ def add(pages,BASE,ORG,DISC):
         v[2]=v[2].replace(m.group(1),m.group(1)+f'<br><span class="fine">Status last checked {c} · <a href="../{P}#{s}-{i}" data-goatcounter-click="status-{s}">FDA status tracker</a></span>',1); pages[k]=tuple(v)
     from newpages2 import sub
     sub(pages,"fda-approved-peptides-list.html",'<h2 id="approved">',f'<p class="calc-callout"><strong>What changed lately?</strong> <a href="{P}">See the FDA status tracker</a>.</p><h2 id="approved">')
-    h2='<section class="wide"><h2>Tools &amp; buyer guides</h2></section>'
+    h2='<section class="wide"><h2>Latest guides</h2></section>'
     sub(pages,"peptides/index.html",h2,h2+f'<section class="wide two" aria-label="Status tracker"><a class="tile" href="../{P}"><h3>FDA status tracker</h3><p>Approvals, PCAC votes and policy changes, dated and sourced.</p></a></section>')
 LLMS=[("Peptide FDA status tracker",P,"Status by compound with latest FDA event, source and last-checked date, plus a dated What-changed log (approvals, PCAC votes, RIN 0910-ZD94).")]
 CARDS={P:dict(card="fda-status-tracker",kicker="Status tracker · FDA",title="Peptide FDA status tracker",sub="What changed, dated and sourced.",badge="",badge_t="",hot=True)}

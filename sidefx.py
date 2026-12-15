@@ -20,13 +20,13 @@ S5=ct("NCT05822830","SURMOUNT-5 results, ClinicalTrials.gov")
 ST1=ct("NCT03548935","STEP 1 results, ClinicalTrials.gov")
 SM1=ct("NCT04184622","SURMOUNT-1 results, ClinicalTrials.gov")
 ROWS=[
-("SURMOUNT-5 · tirzepatide (10 or 15 mg)","s5_tirz",f'6.1% (<a href="{LILLY_S5}" rel="noopener">Lilly</a>); 2.7% for GI events (<a href="{BC}" rel="noopener">BC PharmaCare</a>)'),
-("SURMOUNT-5 · semaglutide (1.7 or 2.4 mg)","s5_sema",f'8.0% (<a href="{LILLY_S5}" rel="noopener">Lilly</a>); 5.6% for GI events (<a href="{BC}" rel="noopener">BC PharmaCare</a>)'),
-("STEP 1 · semaglutide 2.4 mg","step1_sema",f'4.5% for GI events ({pm(33567185,"NEJM 2021")})'),
+("SURMOUNT-5 · tirzepatide (maximum tolerated dose)","s5_tirz",f'6.1% (<a href="{LILLY_S5}" rel="noopener">Lilly</a>); 2.7% for GI events (<a href="{BC}" rel="noopener">BC PharmaCare</a>)'),
+("SURMOUNT-5 · semaglutide (maximum tolerated dose)","s5_sema",f'8.0% (<a href="{LILLY_S5}" rel="noopener">Lilly</a>); 5.6% for GI events (<a href="{BC}" rel="noopener">BC PharmaCare</a>)'),
+("STEP 1 · semaglutide","step1_sema",f'4.5% for GI events ({pm(33567185,"NEJM 2021")})'),
 ("STEP 1 · placebo","step1_pbo",f'0.8% for GI events ({pm(33567185,"NEJM 2021")})'),
-("SURMOUNT-1 · tirzepatide 5 mg","sm1_5",f'4.3% ({pm(35658024,"NEJM 2022")})'),
-("SURMOUNT-1 · tirzepatide 10 mg","sm1_10",f'7.1% ({pm(35658024,"NEJM 2022")})'),
-("SURMOUNT-1 · tirzepatide 15 mg","sm1_15",f'6.2% ({pm(35658024,"NEJM 2022")})'),
+("SURMOUNT-1 · tirzepatide, lowest dose","sm1_5",f'4.3% ({pm(35658024,"NEJM 2022")})'),
+("SURMOUNT-1 · tirzepatide, middle dose","sm1_10",f'7.1% ({pm(35658024,"NEJM 2022")})'),
+("SURMOUNT-1 · tirzepatide, highest dose","sm1_15",f'6.2% ({pm(35658024,"NEJM 2022")})'),
 ("SURMOUNT-1 · placebo","sm1_pbo",f'2.6% ({pm(35658024,"NEJM 2022")})'),
 ]
 def section():

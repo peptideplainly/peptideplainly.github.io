@@ -54,7 +54,7 @@ def page(path,title,desc,body,schema=(),root=None,robots=""):
 <header class="nav" id="top"><div class="nav-in"><a class="brand" href="{root}index.html">{LOGO.replace("@@ROOT@@",root)}<span>Sun <b>&amp; Steak</b></span></a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav"><span class="sr">Menu</span><span class="bars" aria-hidden="true"></span></button><nav id="mainnav" aria-label="Main"><details class="dd"><summary>Topics</summary><div class="dd-panel">{dd}</div></details>{nav}<a class="nav-sub" href="https://peptideplainly.beehiiv.com/subscribe" data-goatcounter-click="signup-cta" rel="noopener">Get the Friday email</a></nav></div></header>
 <main id="main">{banner}{sub}{body}</main>
 {"" if path=="index.html" else BAND}
-<footer><div class="foot-in"><p class="brand-foot">{LOGO.replace("@@ROOT@@",root).replace('"44"','"56"')}<span>Sun <b>&amp; Steak</b></span></p><p class="foot-tag">Wellness for everyone, sourced. No BS.</p><div class="foot-cols"><div><h3>Sections</h3><p class="foot-secs">{foot_secs}</p></div><div><h3>Peptides</h3><p><a href="{root}peptides/index.html">Peptide guides</a><a href="{root}peptides-101.html">Peptides 101</a><a href="{root}glossary.html">Glossary</a><a href="{root}why-peptide-info-is-confusing.html">Why so confusing?</a><a href="{root}peptide-reconstitution-calculator.html">Peptide calculator</a><a href="{root}how-to-tell-if-a-peptide-source-is-legit.html">How to check a lab report</a></p></div><div><h3>Sun &amp; Steak</h3><p><a href="{root}newsletter.html">Latest issue</a><a href="{root}about.html">About &amp; disclaimer</a><a href="{root}advertise.html">Advertise</a></p></div></div>{SOCIAL_HTML}<p class="fine">Not medical advice. Education only. Sources linked on every claim. © 2026 Sun &amp; Steak</p></div></footer><a class="to-top" href="#top" aria-label="Back to top">↑</a>{JS}{ATTR}</body></html>'''
+<footer><div class="foot-in"><p class="brand-foot">{LOGO.replace("@@ROOT@@",root).replace('"44"','"56"')}<span>Sun <b>&amp; Steak</b></span></p><p class="foot-tag">Wellness for everyone, sourced. No BS.</p><div class="foot-cols"><div><h3>Sections</h3><p class="foot-secs">{foot_secs}</p></div><div><h3>Peptides</h3><p><a href="{root}peptides/index.html">Peptide guides</a><a href="{root}peptides-101.html">Peptides 101</a><a href="{root}glossary.html">Glossary</a><a href="{root}why-peptide-info-is-confusing.html">Why so confusing?</a></p></div><div><h3>Sun &amp; Steak</h3><p><a href="{root}newsletter.html">Latest issue</a><a href="{root}about.html">About &amp; disclaimer</a><a href="{root}advertise.html">Advertise</a></p></div></div>{SOCIAL_HTML}<p class="fine">Not medical advice. Education only. Sources linked on every claim. © 2026 Sun &amp; Steak</p></div></footer><a class="to-top" href="#top" aria-label="Back to top">↑</a>{JS}{ATTR}</body></html>'''
 DISC='<p class="disclaimer"><strong>Not medical advice.</strong> Education only. Talk to a licensed clinician about your health.</p>'
 pages={}
 # ---- Newsletter: only the newest SENT issue is published, at /newsletter.html ----
@@ -153,14 +153,14 @@ if CUR:
     HOME_ISSUE=f'<a class="row-link" href="newsletter.html"><span class="issue-n">#{CUR["n"]}</span><span><strong>{html.escape(CUR["headline"])}</strong><br><span class="fine">{_home_fine}</span></span></a>'
 else:
     HOME_ISSUE='<p>The first issue lands Friday. <a href="#signup">Get it in your inbox</a>.</p>'
-pages["peptides-101.html"]=("Peptides 101: a beginner's guide to peptides | Sun & Steak","What are peptides? A plain-English beginner's guide: approved medicines vs research-only compounds, how to read a study, and how to pick a quality source.",f'''<article class="issue">
+pages["peptides-101.html"]=("Peptides 101: a beginner's guide to peptides | Sun & Steak","What are peptides? A plain-English beginner's guide: approved medicines vs research-only compounds, and how to read a study.",f'''<article class="issue">
 <p class="eyebrow">Beginner's guide</p><h1>Peptides 101: everything a beginner needs, in 5 minutes</h1><p class="lead">Heard about retatrutide, BPC-157 or GHK-Cu and want the real story? Start here. In five minutes you'll know what peptides are, which ones are approved, and how to read the hype.</p>
 <h2>What is a peptide?</h2><p>A peptide is a short chain of <strong>amino acids</strong>, the same building blocks that make up proteins. Long chains are called proteins and short ones are called peptides. Your body makes thousands of them, and many act as messengers. <strong>Insulin</strong>, for example, is a peptide hormone that helps control blood sugar.</p>
 <p>"Peptides" is a huge, loose category. It covers prescription medicines, ingredients in skin creams, food supplements like collagen, and buzzy research compounds still early in testing. That's why every guide here carries a clear badge.</p>
 <h2>Approved medicines vs. "research-only" compounds</h2>
 <ul><li><strong>Approved drugs</strong> (for example semaglutide and tirzepatide) have passed large clinical trials. Regulators like the U.S. FDA reviewed the data, and they're made under strict quality controls. They're prescribed by clinicians.</li>
 <li><strong>Dietary supplements</strong> (for example collagen peptides) are sold as foods. In the U.S. the <a href="https://www.fda.gov/food/information-consumers-using-dietary-supplements/questions-and-answers-dietary-supplements">FDA does not approve supplements before they are marketed</a>.</li>
-<li><strong><span class="badge research">Research purposes only</span></strong> compounds (for example BPC-157 and TB-500) are the exciting frontier: not FDA-approved, with early human evidence, and lab reports aren't proof of what's inside (<a href="how-to-tell-if-a-peptide-source-is-legit.html">how to check a lab report</a>). Some, including BPC-157 and TB-500, are banned in sport (<a href="https://www.wada-ama.org/en/prohibited-list">WADA</a>).</li></ul>
+<li><strong><span class="badge research">Research purposes only</span></strong> compounds (for example BPC-157 and TB-500) are the exciting frontier: not FDA-approved, with early human evidence, and lab reports aren't proof of what's inside. Some, including BPC-157 and TB-500, are banned in sport (<a href="https://www.wada-ama.org/en/prohibited-list">WADA</a>).</li></ul>
 <h2>How to read a study (the quick version)</h2>
 <ol><li><strong>Who was studied?</strong> Cells in a dish → animals → people. Lab and animal results often don't hold up in humans.</li>
 <li><strong>How many?</strong> 12 people is a pilot. Thousands is much more convincing.</li>
@@ -169,13 +169,6 @@ pages["peptides-101.html"]=("Peptides 101: a beginner's guide to peptides | Sun 
 <li><strong>Who paid?</strong> Industry funding is common and not automatically bad, but it's worth noting.</li>
 <li><strong>One study is never the final word.</strong> Look for systematic reviews and meta-analyses that pool many studies.</li></ol>
 <p>New to the terms? See the <a href="glossary.html">glossary</a>.</p>
-<h2>How to pick a quality source</h2>
-<ul><li><strong>Third-party lab tests.</strong> Look for a recent certificate of analysis (COA) from an independent lab, matched to your batch.</li>
-<li><strong>Citations you can click.</strong> The best sources link to the actual study or FDA label.</li>
-<li><strong>Clear labeling.</strong> Purity, amount per vial, and batch number should be easy to find.</li>
-<li><strong>Know the study type.</strong> Human trials, animal studies and lab work each tell you something different.</li>
-<li><strong>Transparent sellers.</strong> Real contact details, clear policies, and honest disclosure of affiliate links.</li>
-<li><strong>For prescription drugs,</strong> go through a licensed prescriber and pharmacy.</li></ul>
 <h2>Where to go next</h2><p>Read our plain-English <a href="peptides/index.html">guides to popular peptides</a>, or read <a href="newsletter.html">the latest issue</a>.</p>{DISC}</article>''')
 G=[("Abstract","A short summary at the top of a research paper."),("Amino acid","A building block of proteins and peptides. There are 20 standard ones."),("Animal study","Research done in animals, often mice or rats. Results often don't carry over to humans."),("Bias","Anything that systematically skews a study's results away from the truth."),("Case report","A description of one patient or a few patients. Useful for ideas, weak as evidence."),("Clinical trial","A study that tests a treatment in people."),("Cohort study","An observational study that follows groups of people over time. It can show links but not cause and effect."),("Confidence interval (CI)","The range the true effect probably falls in. Narrow is more precise."),("Control group","Participants who don't get the treatment, used for comparison."),("Double-blind","Neither participants nor researchers know who got the real treatment."),("FDA","U.S. Food and Drug Administration, which approves medicines in the U.S."),("GLP-1","A natural gut hormone (glucagon-like peptide-1) involved in appetite and blood sugar. Semaglutide mimics it."),("GLP-1 receptor agonist","A drug that activates the GLP-1 receptor, such as semaglutide."),("Hazard ratio (HR)","Compares how often an event happens in two groups. Below 1 means less often in the treatment group."),("In vitro","Done in cells or tissue in a lab, not in a living body."),("Meta-analysis","A study that statistically combines the results of many earlier studies."),("Observational study","Researchers watch what happens without assigning treatments."),("Peptide","A short chain of amino acids."),("Pilot study","A small, early study to test whether a bigger one is feasible."),("Placebo","An inactive dummy treatment used for comparison."),("PMID","PubMed ID, a unique number for each paper on PubMed."),("PubMed","A free database of medical research run by the U.S. National Library of Medicine."),("Randomized controlled trial (RCT)","Participants are randomly assigned to a treatment or a control. The gold standard for testing treatments."),("Research chemical","A compound sold for lab research, not approved for human use."),("Retrospective study","Looks back at existing records rather than following people forward."),("Systematic review","A structured review of all studies on a question, following a set method."),("WADA","World Anti-Doping Agency, which maintains the list of substances banned in sport.")]
 pages["glossary.html"]=("Peptide research glossary: plain-English definitions | Sun & Steak","Plain-English definitions of peptide and research terms: RCT, meta-analysis, placebo, hazard ratio, GLP-1, PMID and more.",'<article class="issue"><p class="eyebrow">Reference</p><h1>Glossary: peptide research terms, decoded</h1><p class="lead">RCTs, meta-analyses, hazard ratios: the words behind every peptide headline, in plain English, so you can read any study like a pro.</p><dl class="gloss">'+"".join(f'<dt id="{t.split()[0].lower()}">{t}</dt><dd>{d}</dd>' for t,d in G)+'</dl><p>Ready to use them? Try <a href="peptides-101.html">Peptides 101</a>.</p>'+DISC+'</article>')
@@ -242,8 +235,8 @@ QH={"collagen-peptides":("What are collagen peptides?","Are collagen peptides FD
 import extras3 as _e3; QH.update(_e3.QH3)
 import advertise
 GLP1=["semaglutide","tirzepatide","retatrutide","orforglipron"]
-GLP1_DESC={'semaglutide': 'What is semaglutide (Ozempic, Wegovy, Rybelsus)? How it works, STEP 1 and SELECT results, FDA label dosing, side effects and FAQs.', 'tirzepatide': 'What is tirzepatide (Mounjaro, Zepbound)? How it works, how it beat semaglutide in SURMOUNT-5, FDA label dosing, side effects and FAQs.', 'retatrutide': "What is retatrutide? Lilly's triple-agonist shot hit up to −25% average weight change in TRIUMPH-1. Results, side effects, FDA status and FAQs.", 'orforglipron': "What is orforglipron (Foundayo)? Lilly's FDA-approved daily GLP-1 pill: how it works, ATTAIN-1 results, label dosing, side effects and FAQs."}
-GLP1_TITLE={'semaglutide': 'What is semaglutide? Ozempic & Wegovy results, dosing', 'tirzepatide': 'What is tirzepatide? Mounjaro & Zepbound results, dosing', 'retatrutide': 'What is retatrutide? Results, side effects & status', 'orforglipron': 'What is orforglipron (Foundayo)? The GLP-1 pill explained'}
+GLP1_DESC={'semaglutide': 'What is semaglutide (Ozempic, Wegovy, Rybelsus)? How it works, STEP 1 and SELECT results, side effects and FAQs.', 'tirzepatide': 'What is tirzepatide (Mounjaro, Zepbound)? How it works, how it beat semaglutide in SURMOUNT-5, side effects and FAQs.', 'retatrutide': "What is retatrutide? Lilly's triple-agonist shot hit up to −25% average weight change in TRIUMPH-1. Results, side effects, FDA status and FAQs.", 'orforglipron': "What is orforglipron (Foundayo)? Lilly's FDA-approved daily GLP-1 pill: how it works, ATTAIN-1 results, side effects and FAQs."}
+GLP1_TITLE={'semaglutide': 'What is semaglutide? Ozempic & Wegovy results', 'tirzepatide': 'What is tirzepatide? Mounjaro & Zepbound results', 'retatrutide': 'What is retatrutide? Results, side effects & status', 'orforglipron': 'What is orforglipron (Foundayo)? The GLP-1 pill explained'}
 for k,d in GLP1_DESC.items(): PEP[k]=(PEP[k][0],d)+PEP[k][2:]
 EVH={"approved":"The results: what the trials found","research":"What researchers have found so far","supplement":"The results: what the studies found"}
 GOALCTA={"approved":"Want the full picture?","research":"Curious what else is out there?","supplement":"Want the full picture?"}
@@ -348,24 +341,24 @@ import newpages2; newpages2.add(pages,BASE,ORG,DISC,NOTE,X,glp1cmp.ROWS); newpag
 # Above-the-fold signup strip: FALLBACK picks (no GoatCounter API token on the box, Oct 17 2026): home + the two GLP-1 bread-winners
 ATF_SIGNUP=[("peptides/semaglutide.html","semaglutide"),("peptides/retatrutide.html","retatrutide")]
 newpages2.signup_atf(pages,ATF_SIGNUP)
-import newpages3; newpages3.add(pages,BASE,ORG,DISC); newpages3.wire(pages)
+import compounded; compounded.add(pages,BASE,ORG,DISC); compounded.wire(pages)
 import fdalist; fdalist.add(pages,BASE,ORG,DISC); fdalist.wire(pages)
 import news4; news4.add(pages,BASE,ORG,DISC); news4.wire(pages)
 import tracker; tracker.add(pages,BASE,ORG,DISC)
 import fdawarn as _wl; _wl.add(pages,BASE,ORG,DISC)
 import nlarchive; nlarchive.add(pages,SENT,CUR,BASE,ORG)
 import leadins; LEADS=leadins.apply(pages); print('LEADINS',LEADS)
-import sponsor; from newpages import CALC as _CALC; SPONSORED=sponsor.apply(pages,_CALC)
+import sponsor; SPONSORED=sponsor.apply(pages)
 import renpho; AFFILIATE=renpho.apply(pages)
 import extras3; extras3.wire3(pages)
 seo.check(pages)
-import retire; retire.prune(pages)
+import retire
 # ---- OG cards: manifest for scripts/og.py; wire og:image only where the PNG exists ----
 CARDS={}
 for _s in PEP:
     _bk,_bt=X[_s]["badge"]; CARDS[f"peptides/{_s}.html"]=dict(card=_s,kicker=CATS[META[_s][0]],title=PEP[_s][0],sub=EXCITE[_s][2],badge=_bk,badge_t=_bt,hot=_s=="retatrutide")
 CARDS["glp1-comparison.html"]=dict(card="glp1-comparison",kicker="Spotlight · weight loss",title="Semaglutide vs tirzepatide vs retatrutide vs orforglipron",sub="The big four GLP-1s, side by side.",badge="",badge_t="",hot=False)
-CARDS.update(newpages.CARDS); CARDS.update(newpages2.CARDS); CARDS.update(newpages3.CARDS); CARDS.update(fdalist.CARDS); CARDS.update(news4.CARDS); CARDS.update(tracker.CARDS); CARDS.update(_wl.CARDS); retire.prune_cards(CARDS)
+CARDS.update(newpages.CARDS); CARDS.update(newpages2.CARDS); CARDS.update(compounded.CARDS); CARDS.update(fdalist.CARDS); CARDS.update(news4.CARDS); CARDS.update(tracker.CARDS); CARDS.update(_wl.CARDS)
 (P/"og").mkdir(exist_ok=True); (P/"og"/"cards.json").write_text(json.dumps(CARDS,ensure_ascii=False,indent=1))
 for _p,_c in CARDS.items():
     if (P/"og"/f"{_c['card']}.jpg").exists(): OG_IMG[_p]=f"og/{_c['card']}.jpg"
@@ -399,7 +392,7 @@ for h in (P/"issues").glob("issue-*.html"):
     if h.stem not in _sent: h.unlink()
 for st in _sent: (P/"issues"/f"{st}.html").write_text(_stub.replace("../newsletter.html",f"../newsletter/issue-{int(st.split('-')[1]):03d}.html").replace(BASE+"/newsletter.html",f"{BASE}/newsletter/issue-{int(st.split('-')[1]):03d}.html"))
 retire.stubs(P)
-urls=list(pages)+["about.html"]
+urls=[u for u,v in pages.items() if not (len(v)>5 and v[5]=="noindex")]+["about.html"]  # noindex pages (sponsored archive issues) stay out of the sitemap
 (P/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{BASE}/{u}</loc><lastmod>{LASTMOD}</lastmod></url>\n".replace("/index.html","/") for u in urls)+"</urlset>\n")
 # IndexNow key file (served at /<key>.txt). Ping with: python3 scripts/indexnow.py  (needs Tegan OK)
 INDEXNOW_KEY="9a85cb3b2d8f745f25610a7da0dbad98"
@@ -408,16 +401,11 @@ INDEXNOW_KEY="9a85cb3b2d8f745f25610a7da0dbad98"
 ab=(P/"about_body.html").read_text().replace("{N}",str(len(PEP)))
 (P/"about.html").write_text(page("about.html","About Sun & Steak + medical disclaimer","About Sun & Steak: sourced wellness and peptide research for everyone, in plain English, how we work, and our full medical disclaimer.",ab,seo.about_schema(BASE,ORG)))
 
-LL=["# Sun & Steak","","> New-age wellness for everyone, sourced and in plain English: seed oils, red meat, endocrine disruptors and plastics, testosterone, women's health (hormones, cycles, perimenopause and menopause), sleep, lifting, sunlight and vitamin D, lab tests and real food, plus a peptide research library (formerly Peptide Plainly) and a free newsletter every Friday. Every claim links to PubMed or official FDA/WADA sources. Education only, not medical advice. We never give doses for research-only peptides; for FDA-approved drugs we summarize the official label and note that the prescriber sets the dose.","","## Start here",f"- [Peptides 101]({BASE}/peptides-101.html): what peptides are, approved vs research-only, reading studies",f"- [Why is peptide info so confusing?]({BASE}/why-peptide-info-is-confusing.html)",f"- [Glossary]({BASE}/glossary.html)","","## Peptide guides (why people are excited, quick facts, dosing & timing, evidence, FAQ)"]
+LL=["# Sun & Steak","","> New-age wellness for everyone, sourced and in plain English: seed oils, red meat, endocrine disruptors and plastics, testosterone, women's health (hormones, cycles, perimenopause and menopause), sleep, lifting, sunlight and vitamin D, lab tests and real food, plus a peptide research library (formerly Peptide Plainly) and a free newsletter every Friday. Every claim links to PubMed or official FDA/WADA sources. Education only, not medical advice. We never give doses for research-only peptides; for FDA-approved drugs we summarize the official label and note that the prescriber sets the dose.","","## Start here",f"- [Peptides 101]({BASE}/peptides-101.html): what peptides are, approved vs research-only, reading studies",f"- [Why is peptide info so confusing?]({BASE}/why-peptide-info-is-confusing.html)",f"- [Glossary]({BASE}/glossary.html)","","## Peptide guides (why people are excited, quick facts, evidence, FAQ)"]
 LL[LL.index("## Start here"):LL.index("## Start here")]=["## Sun & Steak sections"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in topics.LLMS]+[""]
 LL[LL.index("## Start here"):LL.index("## Start here")]=["## Featured: the GLP-1 weight-loss guides","Our most popular guides. Retatrutide is the hottest one right now."]+[f"- [{glp1cmp.TITLE}]({BASE}/glp1-comparison.html): {glp1cmp.DESC}"]+[f"- [{GLP1_TITLE[s]}]({BASE}/peptides/{s}.html): {X[s]['badge'][1]}. {PEP[s][1]}" for s in GLP1]+[""]
 for slug,(name,desc,*_) in PEP.items(): LL.append(f"- [{X[slug]['h1']}]({BASE}/peptides/{slug}.html): {X[slug]['badge'][1]}. {desc}")
-LL+=["","## More guides"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in newpages.LLMS+newpages2.LLMS+newpages3.LLMS+fdalist.LLMS+news4.LLMS+tracker.LLMS+_wl.LLMS]
+LL+=["","## More guides"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in newpages.LLMS+newpages2.LLMS+compounded.LLMS+fdalist.LLMS+news4.LLMS+tracker.LLMS+_wl.LLMS]
 LL+=["","## Newsletter (free, every Friday)"]+([f"- [Latest issue]({BASE}/newsletter.html): Issue #{CUR['n']}, week of {CUR['date']}"]+([f"- Next issue: {NEXT_TXT}"] if NEXT_TXT else []) if CUR else [])+["- Subscribe: https://peptideplainly.beehiiv.com/subscribe","",f"## About\n- [About & medical disclaimer]({BASE}/about.html)",f"- [Advertise with us]({BASE}/advertise.html): sponsor the guides or the Friday newsletter (always labeled Sponsored)"]
-(P/"llms.txt").write_text(retire.fix_text(__import__("nodose").fix_text("\n".join(LL)+"\n")))
-# ---- retired pages: strip every promo link/CTA from all written HTML (final pass) ----
-for _f in P.rglob("*.html"):
-    _rel=str(_f.relative_to(P))
-    if _rel.split("/")[0] in ("growth","social","drafts",".git","node_modules"): continue
-    _s=_f.read_text(); _n=retire.fix(_rel,_s)
-    if _n!=_s: _f.write_text(_n)
+(P/"llms.txt").write_text(__import__("nodose").fix_text("\n".join(LL)+"\n"))
+retire.check(P)  # no page may link to a retired URL

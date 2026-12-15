@@ -30,6 +30,8 @@ def sponsor(i,ROOT=""):
     return (f'<aside class="sponsor" aria-label="Sponsored by {n}"><p class="sp-label">Sponsored{(' · '+e(fm['sponsor_disclosure'])) if fm.get('sponsor_disclosure') else ''}</p>{LOGO}<h2>{n}</h2><p>{e(fm["sponsor_copy"])}</p>'
         f'<p><a class="btn sp-btn" href="{e(url)}" rel="sponsored noopener" target="_blank" data-goatcounter-click="sponsor-{slug}-{camp}">{e(fm["sponsor_cta"])}</a></p>'
         f'<p class="fine sp-disc">Paid sponsorship. {n} paid to appear in this issue. Sponsors don\'t review or influence our editorial content, and a sponsorship is not an endorsement. Not medical advice; research-only compounds are not approved for human use.</p></aside>')
+# Paid-placement archive issues (a sponsor block is present) are noindex and kept out of the sitemap.
+def _sponsored(i): return any((i.get("fm") or {}).get(k) for k in ("sponsor_name","sponsor_copy","sponsor_url","sponsor_cta"))
 def watch(upto_iso=None, root=""):
     items=[x for x in tracker.LOG if not upto_iso or x[0]<=upto_iso][:3]
     if not items: return ""
@@ -51,4 +53,4 @@ def add(pages,SENT,CUR,BASE,ORG):
         eb=f"Issue #{i['n']}"+(f" · {i['date']}" if i['date'] else "")
         cur=' <a href="../newsletter.html">Read the latest issue</a>.' if i is not CUR else ""
         pages[path]=(t[:70],d,f'<article class="issue"><p class="crumbs"><a href="../index.html">Home</a> / <a href="../newsletter.html">Newsletter</a> / Issue #{i["n"]}</p><p class="eyebrow">{eb}</p><h1>{i["headline"]}</h1>{body}{sponsor(i,"../")}{watch(i["iso"],"../")}<p class="fine">Archived issue, published as sent {" (it went out under our former name, Peptide Plainly)" if i["n"]<=8 else ""}.{cur}</p></article>',
-            [ORG,{"@type":"Article","headline":t,"url":f"{BASE}/{path}","datePublished":i["iso"],"author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}])
+            [ORG,{"@type":"Article","headline":t,"url":f"{BASE}/{path}","datePublished":i["iso"],"author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}}],None,"noindex" if _sponsored(i) else "")
