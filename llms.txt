@@ -1,6 +1,26 @@
 # Sun & Steak
 
-> New-age men's wellness, sourced and in plain English: seed oils, endocrine disruptors and plastics, sleep, lifting, lab tests, real food and looksmaxxing, plus a peptide research library (formerly Peptide Plainly) and a free newsletter every Friday. Every claim links to PubMed or official FDA/WADA sources. Education only, not medical advice. We never give doses for research-only peptides; for FDA-approved drugs we summarize the official label and note that the prescriber sets the dose.
+> New-age men's wellness, sourced and in plain English: seed oils, red meat, endocrine disruptors and plastics, testosterone, sleep, lifting, sunlight and vitamin D, lab tests and real food, plus a peptide research library (formerly Peptide Plainly) and a free newsletter every Friday. Every claim links to PubMed or official FDA/WADA sources. Education only, not medical advice. We never give doses for research-only peptides; for FDA-approved drugs we summarize the official label and note that the prescriber sets the dose.
+
+## Sun & Steak sections
+- [Seed oils: the evidence, no spin](https://sunandsteak.com/seed-oils/index.html): What seed oils are, how fast they took over the US diet, and what the heart trials really found. Sourced, both sides, no spin.
+- [Red meat: the nutrient-dense case](https://sunandsteak.com/red-meat/index.html): Why unprocessed red meat is one of the most nutrient-dense foods: protein, B12, zinc, heme iron and creatine. Sourced, with the fine print.
+- [Plastics & endocrine disruptors](https://sunandsteak.com/plastics/index.html): BPA, phthalates and microplastics: how much gets into you, what it's linked to, and the simple swaps that cut exposure. Sourced.
+- [Testosterone basics: what moves it](https://sunandsteak.com/testosterone/index.html): What lowers testosterone (sleep, body fat, plastics, low vitamin D), what raises it, and how to get it tested right. Sourced, no dosing.
+- [Sleep: your most underrated edge](https://sunandsteak.com/sleep/index.html): How much sleep men need and what short sleep costs: testosterone, hunger hormones and fat loss. The research, sourced.
+- [Lifting: strength is a survival stat](https://sunandsteak.com/lifting/index.html): Strength training and grip strength are linked to living longer. The research on lifting, longevity and protein, sourced.
+- [Sunlight & vitamin D: the real story](https://sunandsteak.com/sunlight-vitamin-d/index.html): Sun exposure, vitamin D deficiency and what the vitamin D pill trials showed. The evidence on getting outside, sourced.
+- [Lab tests to ask your doctor about](https://sunandsteak.com/lab-tests/index.html): The lab tests men should ask their doctor about: testosterone done right, apoB, Lp(a) and A1C, with what guidelines say. Sourced.
+- [Real food: eat like it matters](https://sunandsteak.com/real-food/index.html): Ultra-processed food vs real food: the NIH trial, the 45-meta-analysis umbrella review and building plates around protein. Sourced.
+- [Seed oils and your heart: the evidence, both sides](https://sunandsteak.com/seed-oils/seed-oils-heart-health-evidence.html): Soybean, corn, safflower and sunflower oil went from rare to everywhere. What the buried trials found, what the big cohorts say, and our take.
+- [Red meat: the nutrient-dense case](https://sunandsteak.com/red-meat/red-meat-benefits-evidence.html): The nutrient-dense case for red meat: muscle-building protein, B12, zinc, heme iron and creatine. Plus the processed-meat fine print, sourced.
+- [BPA, phthalates and microplastics: what's in you](https://sunandsteak.com/plastics/bpa-phthalates-microplastics.html): BPA in 92.6% of Americans, phthalates linked to lower testosterone, microplastics in artery plaque. What the studies show and what you can cut.
+- [What lowers testosterone (and what brings it back)](https://sunandsteak.com/testosterone/what-lowers-testosterone.html): What drags testosterone down: short sleep, excess body fat, plastic chemicals, low vitamin D. What the studies show and how T is properly tested.
+- [Short sleep: lower T, more hunger, worse fat loss](https://sunandsteak.com/sleep/short-sleep-hunger-fat-loss.html): Cut sleep and you cut testosterone, spike hunger hormones and lose more muscle on a diet. What the sleep studies show, sourced.
+- [Lifting and longevity: strength is a survival stat](https://sunandsteak.com/lifting/lifting-longevity-evidence.html): Muscle-strengthening work is linked to 10–17% lower death risk, grip strength predicts mortality, and protein boosts gains. The evidence, sourced.
+- [Sunlight vs vitamin D pills: what the evidence shows](https://sunandsteak.com/sunlight-vitamin-d/sunlight-vitamin-d-evidence.html): Sun avoiders had about twice the death rate in a Swedish cohort, UVA lowered blood pressure, yet vitamin D pills disappointed in VITAL. Sourced.
+- [Labs to ask your doctor about](https://sunandsteak.com/lab-tests/labs-to-ask-your-doctor-about.html): Testosterone done right, apoB, Lp(a) and A1C: the lab tests worth asking your doctor about, what each measures and what guidelines say.
+- [Ultra-processed food: the trial that changed the debate](https://sunandsteak.com/real-food/ultra-processed-food-evidence.html): In an NIH trial, people ate 508 more calories a day on ultra-processed food and gained weight. Plus the umbrella review of 45 meta-analyses.
 
 ## Featured: the GLP-1 weight-loss guides
 Our most popular guides. Retatrutide is the hottest one right now.

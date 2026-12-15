@@ -72,7 +72,7 @@ def nsw(BASE,ORG,DISC):
 <h2 id="faq">NSW peptide surge FAQ</h2>{faqh(NSW_FAQ)}{DISC}</article>'''
     t="NSW peptide ER surge: 1,180 visits, retatrutide in 833"
     d="NSW Health data: peptide-linked ER visits rose from 5 a month to 217, with retatrutide mentioned in 833 of 1,180. What it means and the risks."
-    schema=[ORG,{"@type":"NewsArticle","headline":"Peptide ER visits exploded in NSW: 5 a month to 217","description":d,"url":url,"inLanguage":"en","datePublished":"2026-10-20","dateModified":"2026-10-20","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"},"image":BASE+"/og/nsw-peptide-surge.png",
+    schema=[ORG,{"@type":"NewsArticle","headline":"Peptide ER visits exploded in NSW: 5 a month to 217","description":d,"url":url,"inLanguage":"en","datePublished":"2026-10-20","dateModified":"2026-10-20","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"},"image":BASE+"/og/nsw-peptide-surge.jpg",
         "citation":[{"@type":"Report","name":"Emergency department presentations mentioning unapproved peptide use, NSW, July 2025 to September 2026","url":REP},{"@type":"WebPage","name":"NSW Health warns of surge in hospital presentations linked to peptide use","url":MR}]},
         faqld(NSW_FAQ),crumbs(BASE,[("Peptide guides",BASE+"/peptides/"),("NSW peptide ER surge",url)])]
     return (t,d,body,schema)
@@ -139,7 +139,7 @@ def bpc(BASE,ORG,DISC):
 <h2 id="faq">BPC-157 policy FAQ</h2>{faqh(BPC_FAQ)}{DISC}</article>'''
     t="BPC-157 and the HHS peptide compounding policy, explained"
     d="HHS's peptide compounding policy published Oct 30 and covers six peptides, including BPC-157. Who it covers, what it doesn't do, and comment deadline."
-    schema=[ORG,{"@type":"NewsArticle","headline":"BPC-157 and the HHS peptide compounding policy","description":d,"url":url,"inLanguage":"en","datePublished":"2026-10-20","dateModified":"2026-10-31","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"},"image":BASE+"/og/bpc-157-policy.png",
+    schema=[ORG,{"@type":"NewsArticle","headline":"BPC-157 and the HHS peptide compounding policy","description":d,"url":url,"inLanguage":"en","datePublished":"2026-10-20","dateModified":"2026-10-31","author":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"},"image":BASE+"/og/bpc-157-policy.jpg",
         "citation":[{"@type":"WebPage","name":"Federal Register 2026-22192 (91 FR 68526)","url":FRDOC},{"@type":"WebPage","name":"HHS Enforcement Discretion Policy (Appendices A and B)","url":HHSPDF},{"@type":"WebPage","name":"RIN 0910-ZD94 EO 12866 review","url":RIN},{"@type":"WebPage","name":"Doctors for America statement","url":DFA},{"@type":"NewsArticle","name":"US FDA takes step to change peptide compounding policy (Reuters)","url":REU},{"@type":"WebPage","name":"503A bulk drug substance categories","url":CAT}]},
         faqld(BPC_FAQ),crumbs(BASE,[("Peptide guides",BASE+"/peptides/"),("BPC-157 and the FDA interim policy",url)])]
     return (t,d,body,schema)

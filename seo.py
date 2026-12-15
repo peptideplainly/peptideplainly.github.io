@@ -14,7 +14,7 @@ TITLE_FIX={
 }
 DESC_FIX={
 "peptides/index.html":"Compare 21 popular peptides side by side: what each is for, FDA status and how it's taken. Semaglutide, tirzepatide, retatrutide, BPC-157 & more.",
-"index.html":"The real results behind today's hottest peptides: weight loss, recovery, skin and longevity. Sourced, plain-English guides plus a free weekly email.",
+"index.html":"Seed oils, red meat, plastics, testosterone, sleep, lifting, sunlight, labs, real food and peptides: bold, sourced men's health in plain English.",
 "advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Sun & Steak's guides or Friday newsletter. Sponsored placements are always disclosed.",
 }
 def crumbs(BASE,items):

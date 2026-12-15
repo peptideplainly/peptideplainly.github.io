@@ -1,0 +1,164 @@
+{
+ "seed-oils/index.html": {
+  "card": "ss-seed-oils",
+  "kicker": "Seed oils",
+  "title": "Seed oils: the evidence, no spin",
+  "sub": "Seed oils went from rare to a staple of the American diet in a single century. We dig into what that did to…",
+  "img": "seed-oils",
+  "c": "#f5b700",
+  "ct": "#111"
+ },
+ "red-meat/index.html": {
+  "card": "ss-red-meat",
+  "kicker": "Red meat",
+  "title": "Red meat: the nutrient-dense case",
+  "sub": "Unprocessed red meat packs complete protein, B12, zinc, heme iron and creatine into one plate. Here's the…",
+  "img": "red-meat",
+  "c": "#e01e37",
+  "ct": "#fff"
+ },
+ "plastics/index.html": {
+  "card": "ss-plastics",
+  "kicker": "Plastics",
+  "title": "Plastics & endocrine disruptors",
+  "sub": "Plastic chemicals show up in nearly everyone tested. Here's what's linked to what, what's still unknown, and…",
+  "img": "plastics",
+  "c": "#00b4d8",
+  "ct": "#111"
+ },
+ "testosterone/index.html": {
+  "card": "ss-testosterone",
+  "kicker": "Testosterone",
+  "title": "Testosterone basics: what moves it",
+  "sub": "Testosterone basics without the bro-science: what drags it down, what pushes it back up, and how it's…",
+  "img": "testosterone",
+  "c": "#ff6b1a",
+  "ct": "#111"
+ },
+ "sleep/index.html": {
+  "card": "ss-sleep",
+  "kicker": "Sleep",
+  "title": "Sleep: your most underrated edge",
+  "sub": "Sleep is free, legal and brutally effective. Skimp on it and the studies show your hormones, hunger and diet…",
+  "img": "sleep",
+  "c": "#6a4cff",
+  "ct": "#fff"
+ },
+ "lifting/index.html": {
+  "card": "ss-lifting",
+  "kicker": "Lifting",
+  "title": "Lifting: strength is a survival stat",
+  "sub": "Lifting isn't vanity. Strength training and grip strength are tied to living longer, and the research on…",
+  "img": "lifting",
+  "c": "#1db954",
+  "ct": "#111"
+ },
+ "sunlight-vitamin-d/index.html": {
+  "card": "ss-sunlight-vitamin-d",
+  "kicker": "Sun & vitamin D",
+  "title": "Sunlight & vitamin D: the real story",
+  "sub": "The sun got a bad rap. Here's what the data say about sunlight, vitamin D and why the pills haven't lived up…",
+  "img": "sun",
+  "c": "#ffd23f",
+  "ct": "#111"
+ },
+ "lab-tests/index.html": {
+  "card": "ss-lab-tests",
+  "kicker": "Lab tests",
+  "title": "Lab tests to ask your doctor about",
+  "sub": "Your annual checkup might be missing the tests that matter most. Here's what to ask about, and why. Always go…",
+  "img": "labs",
+  "c": "#ff2e93",
+  "ct": "#111"
+ },
+ "real-food/index.html": {
+  "card": "ss-real-food",
+  "kicker": "Real food",
+  "title": "Real food: eat like it matters",
+  "sub": "Real food beats engineered food. The best trial we have showed a 500-calorie-a-day difference, and the big…",
+  "img": "real-food",
+  "c": "#8ac926",
+  "ct": "#111"
+ },
+ "seed-oils/seed-oils-heart-health-evidence.html": {
+  "card": "ss-seed-oils-seed-oils-heart-health-evidence",
+  "kicker": "Seed oils",
+  "title": "Seed oils and your heart: the evidence, both sides",
+  "sub": "2 min read · 8 sources",
+  "img": "seed-oils",
+  "c": "#f5b700",
+  "ct": "#111"
+ },
+ "red-meat/red-meat-benefits-evidence.html": {
+  "card": "ss-red-meat-red-meat-benefits-evidence",
+  "kicker": "Red meat",
+  "title": "Red meat: the nutrient-dense case",
+  "sub": "2 min read · 9 sources",
+  "img": "red-meat",
+  "c": "#e01e37",
+  "ct": "#fff"
+ },
+ "plastics/bpa-phthalates-microplastics.html": {
+  "card": "ss-plastics-bpa-phthalates-microplastics",
+  "kicker": "Plastics",
+  "title": "BPA, phthalates and microplastics: what's in you",
+  "sub": "2 min read · 6 sources",
+  "img": "plastics",
+  "c": "#00b4d8",
+  "ct": "#111"
+ },
+ "testosterone/what-lowers-testosterone.html": {
+  "card": "ss-testosterone-what-lowers-testosterone",
+  "kicker": "Testosterone",
+  "title": "What lowers testosterone (and what brings it back)",
+  "sub": "2 min read · 7 sources",
+  "img": "testosterone",
+  "c": "#ff6b1a",
+  "ct": "#111"
+ },
+ "sleep/short-sleep-hunger-fat-loss.html": {
+  "card": "ss-sleep-short-sleep-hunger-fat-loss",
+  "kicker": "Sleep",
+  "title": "Short sleep: lower T, more hunger, worse fat loss",
+  "sub": "2 min read · 6 sources",
+  "img": "sleep",
+  "c": "#6a4cff",
+  "ct": "#fff"
+ },
+ "lifting/lifting-longevity-evidence.html": {
+  "card": "ss-lifting-lifting-longevity-evidence",
+  "kicker": "Lifting",
+  "title": "Lifting and longevity: strength is a survival stat",
+  "sub": "2 min read · 4 sources",
+  "img": "lifting",
+  "c": "#1db954",
+  "ct": "#111"
+ },
+ "sunlight-vitamin-d/sunlight-vitamin-d-evidence.html": {
+  "card": "ss-sunlight-vitamin-d-sunlight-vitamin-d-evidence",
+  "kicker": "Sun & vitamin D",
+  "title": "Sunlight vs vitamin D pills: what the evidence shows",
+  "sub": "2 min read · 6 sources",
+  "img": "sun",
+  "c": "#ffd23f",
+  "ct": "#111"
+ },
+ "lab-tests/labs-to-ask-your-doctor-about.html": {
+  "card": "ss-lab-tests-labs-to-ask-your-doctor-about",
+  "kicker": "Lab tests",
+  "title": "Labs to ask your doctor about",
+  "sub": "2 min read · 6 sources",
+  "img": "labs",
+  "c": "#ff2e93",
+  "ct": "#111"
+ },
+ "real-food/ultra-processed-food-evidence.html": {
+  "card": "ss-real-food-ultra-processed-food-evidence",
+  "kicker": "Real food",
+  "title": "Ultra-processed food: the trial that changed the debate",
+  "sub": "2 min read · 6 sources",
+  "img": "real-food",
+  "c": "#8ac926",
+  "ct": "#111"
+ }
+}
