@@ -6,12 +6,12 @@ Usage (from the repo root, after a deploy is live):
     python3 scripts/indexnow.py             # POST to https://api.indexnow.org/indexnow
 
 Reads the local sitemap.xml (same file GitHub Pages serves) and the key from make_site.py.
-The key file must already be live at https://peptideplainly.com/<key>.txt.
+The key file must already be live at https://sunandsteak.com/<key>.txt.
 """
 import json, pathlib, re, sys, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-HOST = "peptideplainly.com"
+HOST = "sunandsteak.com"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 
 def key():
