@@ -31,7 +31,7 @@ def share(url,txt,slug,label,pitch):
     return s.replace("Share this calculator",label).replace("Know someone mixing up mg, mL and units? Send them the math.",pitch).replace("share-calc-",f"share-{slug}-")
 def nav(items,sig):
     li="".join(f'<li><a href="{h}" data-goatcounter-click="next-{sig}-{k}"><strong>{t}</strong><span>{d}</span></a></li>' for h,k,t,d in items)
-    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{sig}-signup" rel="noopener"><strong>Get the Friday email</strong><span>The week\'s biggest peptide news, free, in five minutes.</span></a></li></ul></nav>'
+    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{sig}-signup" rel="noopener"><strong>Get the Friday email</strong><span>Men\'s health research, sourced, free, in five minutes.</span></a></li></ul></nav>'
 NSW_FAQ=[
 ("How many people went to hospital after using peptides in NSW?",f'NSW Health counted 1,180 emergency department presentations that mentioned unapproved peptide use between 1 July 2025 and 30 September 2026, in people aged 16 and over ({a(REP,"NSW Health report")}). That counts visits, not unique people, and doesn\'t prove the peptide caused the visit.'),
 ("Which peptide showed up most?",f'Retatrutide. It was mentioned in 833 of the 1,180 presentations (71%) ({a(REP,"NSW Health")}). Retatrutide is an investigational drug that isn\'t approved in Australia or the US.'),

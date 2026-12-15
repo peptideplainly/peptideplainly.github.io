@@ -114,7 +114,7 @@ def calculator(BASE,ORG,DISC):
     schema=[ORG,{"@type":"WebApplication","name":"Peptide reconstitution calculator","alternateName":["Peptide calculator","Reconstitution calculator","Semaglutide & tirzepatide units calculator"],"url":url,"description":d,"applicationCategory":"HealthApplication","operatingSystem":"Any","isAccessibleForFree":True,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":BASE+"/#org"}},
         faqld(CALC_FAQ),crumbs(BASE,[("Peptide guides",BASE+"/peptides/"),("Peptide calculator",url)])]
     return (t,d,body,schema)
-OLD_CALC_HTML='<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Peptide reconstitution calculator | Peptide Plainly</title><link rel="canonical" href="https://peptideplainly.com/peptide-reconstitution-calculator.html"><meta http-equiv="refresh" content="0; url=peptide-reconstitution-calculator.html"><meta name="viewport" content="width=device-width,initial-scale=1"><script>location.replace("peptide-reconstitution-calculator.html"+location.search+location.hash)</script></head><body><p>The calculator has moved: <a href="peptide-reconstitution-calculator.html">open the peptide reconstitution calculator</a>.</p></body></html>\n'
+OLD_CALC_HTML='<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Peptide reconstitution calculator | Sun &amp; Steak</title><link rel="canonical" href="https://sunandsteak.com/peptide-reconstitution-calculator.html"><meta http-equiv="refresh" content="0; url=peptide-reconstitution-calculator.html"><meta name="viewport" content="width=device-width,initial-scale=1"><script>location.replace("peptide-reconstitution-calculator.html"+location.search+location.hash)</script></head><body><p>The calculator has moved: <a href="peptide-reconstitution-calculator.html">open the peptide reconstitution calculator</a>.</p></body></html>\n'
 
 # ---- c) How to tell if a peptide source is legit ----
 LEGIT_FAQ=[("What is a COA for peptides?","A certificate of analysis: a lab report for one specific batch. A useful one names the compound, the batch or lot number, the testing lab, the test date, and results like HPLC purity and a mass-spec identity check."),
@@ -196,7 +196,7 @@ def next_links(slug):
     if slug in ("semaglutide","tirzepatide","retatrutide","orforglipron"): L.append((SE,"Retatrutide side effects","What 13,589 users reported online, from the new JAMA study.","reta-se"))
     L.append((LEGIT,"How to check a lab report","Read a COA, verify third-party testing, spot the red flags.","legit"))
     li="".join(f'<li><a href="{"" if u.startswith("peptides/") else "../"}{u.split("/")[-1] if u.startswith("peptides/") else u}" data-goatcounter-click="next-{slug}-{tag}"><strong>{t}</strong><span>{d}</span></a></li>' for u,t,d,tag in L)
-    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{slug}-signup" rel="noopener"><strong>Get the Friday email</strong><span>The week\'s biggest peptide news, free, in five minutes.</span></a></li></ul></nav>'
+    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{slug}-signup" rel="noopener"><strong>Get the Friday email</strong><span>Men\'s health research, sourced, free, in five minutes.</span></a></li></ul></nav>'
 def link_guides(pages,slugs):
     for s in slugs:
         k=f"peptides/{s}.html"; v=list(pages[k]); a='<h2 id="faq">'; assert a in v[2]; v[2]=v[2].replace(a,next_links(s)+a,1); pages[k]=tuple(v)

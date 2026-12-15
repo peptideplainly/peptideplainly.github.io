@@ -1,21 +1,21 @@
 """SEO polish: short titles (<=70 chars), trimmed meta descriptions (<=155), JSON-LD for Peptides 101, Glossary, About."""
 TITLE_FIX={
-"index.html":"Peptide Plainly: retatrutide, BPC-157 & more, explained",
+"index.html":"Sun & Steak: men's wellness, sourced, in plain English",
 "peptides/index.html":"Peptide guides: semaglutide, retatrutide, BPC-157 & more",
-"peptides/bpc-157.html":"BPC-157: benefits, research & uses | Peptide Plainly",
-"peptides/tb-500.html":"TB-500 (thymosin beta-4): benefits & research | Peptide Plainly",
-"peptides/ghk-cu.html":"GHK-Cu copper peptide: skin benefits & research | Peptide Plainly",
+"peptides/bpc-157.html":"BPC-157: benefits, research & uses | Sun & Steak",
+"peptides/tb-500.html":"TB-500 (thymosin beta-4): benefits & research | Sun & Steak",
+"peptides/ghk-cu.html":"GHK-Cu copper peptide: skin benefits & research | Sun & Steak",
 "peptides/collagen-peptides.html":"Collagen peptides: skin results & how to take them",
 "peptides/tesamorelin.html":"Tesamorelin (Egrifta): belly-fat results, benefits & label dosing",
 "peptides/cjc-1295-ipamorelin.html":"CJC-1295 & ipamorelin: GH stack benefits & research",
 "peptides/mots-c.html":"MOTS-c, the 'exercise' peptide: benefits & research",
 "peptides/pt-141.html":"PT-141 (bremelanotide, Vyleesi): results & how to take it",
-"peptides/semax.html":"Semax nasal brain peptide: benefits & research | Peptide Plainly",
+"peptides/semax.html":"Semax nasal brain peptide: benefits & research | Sun & Steak",
 }
 DESC_FIX={
 "peptides/index.html":"Compare 21 popular peptides side by side: what each is for, FDA status and how it's taken. Semaglutide, tirzepatide, retatrutide, BPC-157 & more.",
 "index.html":"The real results behind today's hottest peptides: weight loss, recovery, skin and longevity. Sourced, plain-English guides plus a free weekly email.",
-"advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Peptide Plainly's guides or Friday newsletter. Lab-tested vendors only, always disclosed.",
+"advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Sun & Steak's guides or Friday newsletter. Lab-tested vendors only, always disclosed.",
 }
 def crumbs(BASE,items):
     return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":u} for i,(n,u) in enumerate([("Home",BASE+"/")]+items)]}
@@ -31,7 +31,7 @@ def apply(pages,BASE,ORG,G):
         "hasDefinedTerm":[{"@type":"DefinedTerm","name":n,"description":x,"url":f"{u}#{n.split()[0].lower()}","inDefinedTermSet":u+"#terms"} for n,x in G]},crumbs(BASE,[("Glossary",u)])])
 def about_schema(BASE,ORG):
     u=BASE+"/about.html"
-    return [ORG,{"@type":"AboutPage","name":"About Peptide Plainly & medical disclaimer","url":u,"inLanguage":"en","about":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}},crumbs(BASE,[("About",u)])]
+    return [ORG,{"@type":"AboutPage","name":"About Sun & Steak + medical disclaimer","url":u,"inLanguage":"en","about":{"@id":BASE+"/#org"},"publisher":{"@id":BASE+"/#org"}},crumbs(BASE,[("About",u)])]
 def check(pages):
     bad=[(k,len(v[0])) for k,v in pages.items() if len(v[0])>70]+[(k,len(v[1])) for k,v in pages.items() if len(v[1])>155]
     assert not bad, f"SEO length check failed: {bad}"

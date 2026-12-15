@@ -1,7 +1,7 @@
 # Oct 27 2026: FDA warning letters & safety alerts on peptide sellers (fda.gov-verified entries only)
 from newpages import faqld,faqh,crumbs,signup
 import fdalist as F
-a=F.a; P="peptide-recalls-and-fda-warning-letters.html"; URL="https://peptideplainly.com/"+P
+a=F.a; P="peptide-recalls-and-fda-warning-letters.html"; URL="https://sunandsteak.com/"+P
 WL="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/"
 # (iso date, recipient, products named, exact FDA quote, slug)  -- each verified on fda.gov Oct 27, 2026
 E=[

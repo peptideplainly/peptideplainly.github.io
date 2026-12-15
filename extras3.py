@@ -46,8 +46,8 @@ RETA_HERO=(f'<div class="hero-reta"><span class="hot-tag">🔥 Hot right now</sp
 LABEL_LINE="Label doses are there so you can follow along with your prescriber. "
 RESEARCH_PAGES={"peptides/retatrutide-side-effects.html","peptides/retatrutide-fda-approval-status.html"}
 def wire3(pages):
-    k="index.html"; v=list(pages[k]); a='<div class="hero-cta">'
-    assert a in v[2]; v[2]=v[2].replace(a,RETA_HERO+a,1); pages[k]=tuple(v)
+    k="index.html"; v=list(pages[k]); a='sourced and dated.</p></section>'  # Sun & Steak: retatrutide card lives in the Peptides section, not the hero
+    assert a in v[2]; v[2]=v[2].replace(a,a[:-10]+RETA_HERO+'</section>',1); pages[k]=tuple(v)
     # research-only pages: no 'label doses' line in the footer disclaimer
     for k in list(pages):
         v=list(pages[k])

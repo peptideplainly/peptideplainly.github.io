@@ -2,7 +2,7 @@
 import fdalist as F
 from newpages import faqld,faqh,crumbs,signup,SUB
 from extras3 import PCAC_VOTES,PCAC_OCT24,PCAC_JUL26
-a=F.a; P="peptide-fda-status-tracker.html"; URL="https://peptideplainly.com/"+P
+a=F.a; P="peptide-fda-status-tracker.html"; URL="https://sunandsteak.com/"+P
 AP=F.AP; RO=F.RO; IV=F.IV
 # slug -> (name, badge, status line, latest event, source html, checked)
 CHK19="Oct 19, 2026"

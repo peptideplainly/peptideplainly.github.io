@@ -4,7 +4,7 @@ from newpages import faqld,faqh,crumbs,signup,SUB
 import newpages2
 from extras3 import FORZ,PCAC_VOTES,PCAC_OCT24,PCAC_JUL26
 P="fda-approved-peptides-list.html"
-URL="https://peptideplainly.com/"+P
+URL="https://sunandsteak.com/"+P
 def DAF(n): return f"https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo={n}"
 def DM(s): return f"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid={s}"
 def a(u,t): return f'<a href="{u}" rel="noopener">{t}</a>'
