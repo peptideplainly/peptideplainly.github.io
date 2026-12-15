@@ -42,7 +42,7 @@ OFFER=('<section class="offer" aria-labelledby="offer-h"><p class="kicker">Found
  '<h2 id="offer-h">Sponsor one Friday issue for $99 <s aria-label="regular price $150">$150</s></h2>'
  '<p>Sole sponsor of the issue, your logo, 50–80 words of copy, one link and a click report. <strong>Two founding sponsors are already booked.</strong> 3 of 5 founding spots left, through Dec 31, 2026.</p>'
  '<p><a class="btn offer-btn" href="https://buy.stripe.com/3cI3cu8vCb2ngBG6MIafS01" rel="noopener" data-goatcounter-click="book-newsletter-feature-top">Book a $99 issue (Stripe)</a></p>'
- '<p class="fine">Always labeled "Sponsored." Research-only vendors welcome; no dosing claims and nothing that encourages human use of research-only compounds. We review your copy first.</p></section>')
+ '<p class="fine">Always labeled "Sponsored." No dosing claims and nothing that encourages human use of research-only compounds. We review your copy first.</p></section>')
 CSS=""".offer{background:var(--card);border:3px solid var(--ink);border-radius:var(--r);box-shadow:5px 5px 0 var(--sun);padding:16px 18px;margin:1.2em 0}
 .offer h2{margin:.2em 0 .4em}.offer h2 s{color:var(--muted);font-size:.7em;margin-left:.2em}
 .offer .offer-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;box-sizing:border-box;text-align:center}

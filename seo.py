@@ -15,7 +15,7 @@ TITLE_FIX={
 DESC_FIX={
 "peptides/index.html":"Compare 21 popular peptides side by side: what each is for, FDA status and how it's taken. Semaglutide, tirzepatide, retatrutide, BPC-157 & more.",
 "index.html":"The real results behind today's hottest peptides: weight loss, recovery, skin and longevity. Sourced, plain-English guides plus a free weekly email.",
-"advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Sun & Steak's guides or Friday newsletter. Lab-tested vendors only, always disclosed.",
+"advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Sun & Steak's guides or Friday newsletter. Sponsored placements are always disclosed.",
 }
 def crumbs(BASE,items):
     return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":u} for i,(n,u) in enumerate([("Home",BASE+"/")]+items)]}
