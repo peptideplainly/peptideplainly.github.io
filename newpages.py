@@ -196,7 +196,7 @@ def next_links(slug):
     if slug in ("semaglutide","tirzepatide","retatrutide","orforglipron"): L.append((SE,"Retatrutide side effects","What 13,589 users reported online, from the new JAMA study.","reta-se"))
     L.append((LEGIT,"How to check a lab report","Read a COA, verify third-party testing, spot the red flags.","legit"))
     li="".join(f'<li><a href="{"" if u.startswith("peptides/") else "../"}{u.split("/")[-1] if u.startswith("peptides/") else u}" data-goatcounter-click="next-{slug}-{tag}"><strong>{t}</strong><span>{d}</span></a></li>' for u,t,d,tag in L)
-    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{slug}-signup" rel="noopener"><strong>Get the Friday email</strong><span>Men\'s health research, sourced, free, in five minutes.</span></a></li></ul></nav>'
+    return f'<nav class="next-up" aria-label="Keep going"><h2>Keep going</h2><ul>{li}<li><a href="{SUB}" data-goatcounter-click="next-{slug}-signup" rel="noopener"><strong>Get the Friday email</strong><span>Wellness research for everyone, sourced, free, in five minutes.</span></a></li></ul></nav>'
 def link_guides(pages,slugs):
     for s in slugs:
         k=f"peptides/{s}.html"; v=list(pages[k]); a='<h2 id="faq">'; assert a in v[2]; v[2]=v[2].replace(a,next_links(s)+a,1); pages[k]=tuple(v)

@@ -9,6 +9,7 @@ SECTIONS=[
  ("red-meat","Red meat","Protein, B12, zinc, heme iron, creatine. The nutrient-dense case.","#e01e37","#fff","red-meat"),
  ("plastics","Plastics","BPA, phthalates, microplastics. What gets into you, and how to cut it.","#00b4d8","#111","plastics"),
  ("testosterone","Testosterone","What drags it down, what moves it back up, and how it's measured.","#ff6b1a","#111","testosterone"),
+ ("womens-health","Women's health","Hormones, cycles, perimenopause and menopause: what the evidence says.","#c026d3","#fff","womens"),
  ("sleep","Sleep","Short sleep costs hormones, hunger control and fat loss.","#6a4cff","#fff","sleep"),
  ("lifting","Lifting","Strength is a survival stat. The data behind lifting heavy.","#1db954","#111","lifting"),
  ("sunlight-vitamin-d","Sun & vitamin D","Sunlight, vitamin D and what the pill trials actually showed.","#ffd23f","#111","sun"),
@@ -68,6 +69,29 @@ SRC={
  "sniderman19":("Sniderman et al., JAMA Cardiology 2019",PM(31642874)),
  "kronenberg22":("Kronenberg et al. (European Atherosclerosis Society), Eur Heart J 2022",PM(36036785)),
  "cdc_a1c":("CDC: The A1C Test","https://www.cdc.gov/diabetes/diabetes-testing/prediabetes-a1c-test.html"),
+ "bull19":("Bull et al., npj Digital Medicine 2019",PM(31482137)),
+ "acog651":("ACOG Committee Opinion No. 651, Obstet Gynecol 2015",PM(26595586)),
+ "mcnulty20":("McNulty et al., Sports Medicine 2020",PM(32661839)),
+ "colenso23":("Colenso-Semple et al., Front Sports Act Living 2023",PM(37033884)),
+ "natalucci26":("Natalucci et al., Nutrients 2026",PM(41978194)),
+ "baker04":("Baker & Driver, J Psychosom Res 2004",PM(15016584)),
+ "sharkey14":("Sharkey et al., Sleep Medicine 2014",PM(24841109)),
+ "pearson25":("Pearson et al., Eur J Sport Sci 2025",PM(40958133)),
+ "straw12":("Harlow et al. (STRAW+10), Menopause 2012",PM(22343510)),
+ "uspstf22":("US Preventive Services Task Force, JAMA 2022",PM(36318127)),
+ "avis15":("Avis et al. (SWAN), JAMA Intern Med 2015",PM(25686030)),
+ "acog141":("ACOG Practice Bulletin No. 141, Obstet Gynecol 2014",PM(24463691)),
+ "xu14":("Xu & Lang, Menopause 2014",PM(24800878)),
+ "haufe22":("Haufe et al., Sleep Med Rev 2022",PM(36356400)),
+ "rossouw02":("Rossouw et al. (Women's Health Initiative), JAMA 2002",PM(12117397)),
+ "manson13":("Manson et al. (Women's Health Initiative), JAMA 2013",PM(24084921)),
+ "cochrane17":("Marjoribanks et al., Cochrane Review 2017",PM(28093732)),
+ "hodis16":("Hodis et al. (ELITE), NEJM 2016",PM(27028912)),
+ "nams22":("The Menopause Society (formerly NAMS) 2022 hormone therapy position statement, Menopause 2022",PM(35797481)),
+ "gonzalez24":("González-Gálvez et al., Climacteric 2024",PM(38353251)),
+ "gore15":("Gore et al. (Endocrine Society EDC-2), Endocrine Reviews 2015",PM(26544531)),
+ "radke19":("Radke et al., Environ Int 2019",PM(31351310)),
+ "wang16":("Wang et al., JAMA Intern Med 2016",PM(27379574)),
 }
 def short(k):
     lab=SRC[k][0]; return lab.split(" (")[0]
@@ -108,6 +132,8 @@ f"""<h2>From rare to everywhere</h2>
 <li>Pooled cohort data on 310,602 people linked the highest linoleic acid intake with 15% fewer coronary events and 21% fewer coronary deaths {C("farvid14")}.</li>
 <li>Across 30 studies, higher blood and tissue levels of linoleic acid went with lower risk of total cardiovascular disease, cardiovascular death and ischemic stroke {C("marklund19")}.</li></ul>
 <p>Note what those are: the Cochrane review is about cutting saturated fat in general, and the cohort and biomarker studies are observational, so they show links, not cause and effect.</p>
+<h2>Does this apply to women?</h2>
+<p>Partly a gap in the trial data. The Sydney study enrolled only men {C("ramsden13")}. The Minnesota experiment included both women and men, 9,423 people aged 20 to 97 living in a nursing home and six state mental hospitals {C("ramsden16")}. In the big cohort data, which is observational, the Nurses' Health Study (83,349 women) and the Health Professionals Follow-up Study (42,884 men) were analyzed together: higher polyunsaturated fat intake went with lower total mortality (HR 0.81, extreme quintiles), and omega-6 intake, especially linoleic acid, was inversely associated with death from most major causes {C("wang16")}. Same debate for everyone: the trials and the cohorts disagree, and neither is the last word.</p>
 <h2>The Sun &amp; Steak take</h2>
 <p>The randomized trials that tested seed oils most directly, against hard outcomes like death, didn't deliver the promised benefit, and in Sydney the seed-oil group did worse. The observational data point the other way. That's not settled science, whatever anyone tells you.</p>
 <p>One move sidesteps the fight entirely: eat less ultra-processed food. In a controlled NIH trial, people ate about 508 more calories a day on an ultra-processed diet than on an unprocessed one {C("hall19")}. More on that in <a href="../real-food/ultra-processed-food-evidence.html">our real-food breakdown</a>.</p>""",
@@ -145,12 +171,15 @@ f"""<h2>BPA: in almost everyone</h2>
 <h2>Microplastics in your arteries</h2>
 <p>In a 2024 study of patients having carotid artery plaque removed, polyethylene was found in the plaque of 58.4% of those followed up. Over about 34 months, people with micro- and nanoplastics in their plaque had a higher risk of heart attack, stroke or death from any cause (hazard ratio 4.53) than those without {C("marfella24")}. It's observational, so it can't prove the plastics caused those events, but it's a signal nobody should ignore.</p>
 <p>And it's in what you drink. A new imaging method estimated about 240,000 plastic particles per liter of bottled water, roughly 90% of them nanoplastics, far more than earlier counts {C("qian24")}.</p>
+<h2>Plastics and women's hormones</h2>
+<p>The Endocrine Society's 2015 scientific statement reviewed the strongest translational evidence on endocrine-disrupting chemicals, including female reproduction and hormone-sensitive cancers in females. It found the bulk of results strengthen the evidence for endocrine health effects, with causal links supported by <strong>animal models</strong> and consistent with human epidemiology, while cautioning about inferring causality in humans {C("gore15")}.</p>
+<p>In humans, a systematic review of phthalate exposure and female reproductive outcomes found moderate evidence linking some phthalates (DEHP, DBP and DEP) to preterm birth. Evidence for pubertal development, time to pregnancy and spontaneous abortion was slight or indeterminate, and the authors said more research is needed {C("radke19")}. The swaps below cut exposure for everyone.</p>
 <h2>What actually cuts your exposure</h2>
 <ul><li><strong>Ditch the cans.</strong> In a randomized crossover trial, eating a serving of canned soup daily for five days raised urinary BPA by 1,221% compared with fresh soup {C("carwile11")}.</li>
 <li><strong>Eat fresh, unpackaged food.</strong> When 20 people in five families ate food that wasn't canned or packaged in plastic for three days, their BPA levels fell 66% and DEHP metabolites fell 53% to 56% {C("rudel11")}.</li></ul>
 <h2>The Sun &amp; Steak take</h2>
 <p>The human evidence is mostly associations and small studies, and plenty is still unknown. But exposure is near-universal and the fixes are cheap: fewer cans, less plastic-packaged food. That's an easy win.</p>""",
-["testosterone/what-lowers-testosterone.html","real-food/ultra-processed-food-evidence.html","sleep/short-sleep-hunger-fat-loss.html"])
+["testosterone/what-lowers-testosterone.html","womens-health/menstrual-cycle-training-sleep.html","real-food/ultra-processed-food-evidence.html","sleep/short-sleep-hunger-fat-loss.html"])
 
 # ------------------------------------------------------------------ TESTOSTERONE
 article("testosterone","what-lowers-testosterone","What lowers testosterone: sleep, fat, plastics and more",
@@ -178,7 +207,7 @@ article("sleep","short-sleep-hunger-fat-loss","Short sleep: lower T, more hunger
 "Cut sleep and you cut testosterone, spike hunger hormones and lose more muscle on a diet. What the sleep studies show, sourced.",
 "Short sleep: lower T, more hunger, worse fat loss",
 "Grinding on five hours of sleep isn't tough. The studies say it quietly wrecks your hormones, your appetite and your diet.",
-f"""<h2>Most men are short</h2>
+f"""<h2>Plenty of adults are short</h2>
 <p>The CDC recommends 7 or more hours of sleep a night for adults aged 18 to 60 {C("cdc_sleep")}. More than a third of US adults report usually sleeping less than that {C("liu16")}.</p>
 <h2>Hunger hormones flip</h2>
 <p>When 12 young men had their sleep restricted, leptin (the "I'm full" hormone) fell 18%, ghrelin (the hunger hormone) rose 28%, and hunger rose 24%, with the biggest cravings for calorie-dense, high-carb foods {C("spiegel04")}.</p>
@@ -192,7 +221,7 @@ f"""<h2>Most men are short</h2>
 <p>Most of these are small, short lab studies. They show what sleep loss does under controlled conditions, not exactly what happens over years.</p>
 <h2>The Sun &amp; Steak take</h2>
 <p>Sleep is the cheapest performance tool you have. Protect 7+ hours like it's a training session.</p>""",
-["testosterone/what-lowers-testosterone.html","lifting/lifting-longevity-evidence.html","sunlight-vitamin-d/sunlight-vitamin-d-evidence.html"])
+["testosterone/what-lowers-testosterone.html","lifting/lifting-longevity-evidence.html","sunlight-vitamin-d/sunlight-vitamin-d-evidence.html","womens-health/menstrual-cycle-training-sleep.html"])
 
 # ------------------------------------------------------------------ LIFTING
 article("lifting","lifting-longevity-evidence","Lifting and longevity: what the data show",
@@ -210,7 +239,7 @@ f"""<h2>Lift, live longer</h2>
 <p>The mortality data are observational: people who lift may differ in other ways. But the direction is consistent, and the training studies are randomized.</p>
 <h2>The Sun &amp; Steak take</h2>
 <p>Get strong, stay strong, eat your protein. It's one of the best-supported habits in this whole site.</p>""",
-["red-meat/red-meat-benefits-evidence.html","sleep/short-sleep-hunger-fat-loss.html","testosterone/what-lowers-testosterone.html"])
+["red-meat/red-meat-benefits-evidence.html","sleep/short-sleep-hunger-fat-loss.html","testosterone/what-lowers-testosterone.html","womens-health/perimenopause-menopause-hrt-evidence.html"])
 
 # ------------------------------------------------------------------ SUN & VITAMIN D
 article("sunlight-vitamin-d","sunlight-vitamin-d-evidence","Sunlight vs vitamin D pills: what the trials show",
@@ -268,6 +297,56 @@ f"""<h2>The NIH experiment</h2>
 <p>Eat food your great-grandfather would recognize. Meat, eggs, fruit, vegetables, real fats. Less stuff in crinkly bags.</p>""",
 ["red-meat/red-meat-benefits-evidence.html","seed-oils/seed-oils-heart-health-evidence.html","plastics/bpa-phthalates-microplastics.html"])
 
+
+# ------------------------------------------------------------------ WOMEN'S HEALTH
+article("womens-health","menstrual-cycle-training-sleep","Your cycle, training and sleep: what the evidence says",
+"Does your menstrual cycle change how you lift, run or sleep? What meta-analyses and small trials show, and what social media oversells. Sourced.",
+"Your cycle, training and sleep: what the evidence says",
+"Hormones swing across the month. Whether that should change how you train or sleep is far less settled than the internet makes it sound.",
+f"""<h2>What a cycle really looks like</h2>
+<p>In 612,613 ovulatory cycles from 124,648 users of one fertility-tracking app, the mean cycle was 29.3 days long. The mean follicular phase (before ovulation) ran 16.9 days and the mean luteal phase (after ovulation) 12.4 days, with wide ranges: 10 to 30 days and 7 to 17 days {C("bull19")}. So the textbook "28 days, ovulation on day 14" is an average that plenty of real cycles don't match.</p>
+<p>Fine print: this is app-user data, and the study was funded by the app's maker. It describes cycles. It doesn't tell you what's normal for you.</p>
+<p>ACOG's opinion on adolescents calls the menstrual cycle a "vital sign," a sign that clinicians should assess as part of overall health {C("acog651")}. Our read: tracking your own cycle, and mentioning big changes to your doctor, is a sensible habit at any age.</p>
+<h2>Does your cycle phase change performance?</h2>
+<p>A systematic review and meta-analysis of 78 studies (51 in the main pooled analysis) looked at exercise performance across cycle phases. Performance <em>might</em> be trivially lower in the early follicular phase (around the start of your period) than in other phases, with a pooled effect size of −0.06 (credible interval −0.16 to 0.04, so it could also be zero). The authors rated the evidence quality "low" and concluded that general guidelines for training across the cycle can't be formed, recommending a personalized approach instead {C("mcnulty20")}.</p>
+<p>An umbrella review of the meta-analyses on resistance training found highly variable results and a pattern of poor methods, including weak verification of which phase women were actually in. Its authors called it premature to conclude that short-term hormone swings appreciably affect acute strength or the strength and muscle gains from training {C("colenso23")}.</p>
+<p>A 2026 narrative review lands in the same place: performance effects across phases are generally small and inconsistent. What does seem to matter day to day is symptom burden, including pain, fatigue, sleep disturbance, gut discomfort and fluid retention {C("natalucci26")}.</p>
+<h2>Sleep across the month</h2>
+<ul><li><strong>Quality dips around your period.</strong> In 26 healthy young women who filled in daily sleep questionnaires for a month, sleep quality was lower in the 3 days before a period and the 4 days of menstruation than in the mid-follicular and early or mid-luteal phases. Total sleep time, time to fall asleep and number of awakenings didn't change. It's small and self-reported {C("baker04")}.</li>
+<li><strong>Hormone changes can fragment sleep.</strong> In 27 women with a night of home sleep monitoring, a steeper rise in progesterone between the follicular and mid-luteal phases went with more time awake after falling asleep. It was one night per woman, so treat it as a clue {C("sharkey14")}.</li>
+<li><strong>Symptoms may matter more than hormone levels.</strong> In 24 rugby league academy athletes (11 naturally cycling) tracked over a five-week camp, sleep wasn't associated with estradiol or progesterone levels. In the naturally cycling athletes, a higher number of symptoms went with a longer time to fall asleep and more light sleep. It's a tiny group {C("pearson25")}.</li></ul>
+<p>Short sleep has its own costs for hormones, hunger and fat loss. See <a href="../sleep/short-sleep-hunger-fat-loss.html">our sleep breakdown</a>.</p>
+<h2>The Sun &amp; Steak take</h2>
+<p>Don't build a rigid "cycle-syncing" plan off a viral post. The best evidence says the effect of phase on performance is small, inconsistent and poorly studied. Do pay attention to <em>your</em> pattern: how you feel, how you sleep, which days training goes well. If your sleep or mood falls apart on a predictable schedule every month, that's worth bringing to a clinician. Everything else is detail.</p>
+<p>Want the lifting side? Start with <a href="../lifting/lifting-longevity-evidence.html">lifting and longevity</a>.</p>""",
+["sleep/short-sleep-hunger-fat-loss.html","lifting/lifting-longevity-evidence.html","womens-health/perimenopause-menopause-hrt-evidence.html"])
+
+article("womens-health","perimenopause-menopause-hrt-evidence","Perimenopause, menopause and HRT: what the evidence says",
+"How long menopause symptoms last, what the big hormone therapy trials found, and what NAMS, ACOG and the USPSTF say. Sourced, no dosing.",
+"Perimenopause, menopause and HRT: what the evidence says",
+"One trial that stopped early in 2002 reshaped how a generation thinks about hormone therapy. Two decades of follow-up give a more nuanced answer.",
+f"""<h2>The stages, in plain English</h2>
+<p>Menopause is defined in hindsight, 12 months after your final period. Perimenopause (the menopausal transition) is the few years before that, with increasingly variable cycle lengths, skipped periods and often symptoms like hot flashes {C("uspstf22")}. A 2012 expert workshop (STRAW+10) updated the standard staging system for reproductive aging and recommended using it regardless of age, ethnicity, body size or lifestyle {C("straw12")}.</p>
+<h2>How common, and how long</h2>
+<ul><li><strong>Common.</strong> ACOG reports that 50% to 82% of US women who go through natural menopause have hot flashes or night sweats (vasomotor symptoms), which peak about a year after the final period {C("acog141")}.</li>
+<li><strong>Longer than many expect.</strong> In the SWAN study, which followed 3,302 women, frequent vasomotor symptoms lasted a median of 7.4 years in total and 4.5 years after the final period. Women who first had them while still premenopausal or early perimenopausal had the longest duration (median over 11.8 years) {C("avis15")}.</li>
+<li><strong>Sleep takes a hit.</strong> A meta-analysis of 24 studies and 63,542 midlife women found sleep disturbance was more common in peri- and postmenopausal women than premenopausal women. The link was small but independent of aging {C("xu14")}. A systematic review of 86 studies concluded that the drop in estrogen and progesterone contributes to these sleep problems, and that timely hormone treatment improved sleep quality {C("haufe22")}.</li></ul>
+<h2>What the big hormone therapy trials found</h2>
+<p>The Women's Health Initiative (WHI) randomized 16,608 postmenopausal women aged 50 to 79 with a uterus to combined estrogen plus progestin or placebo. It was stopped after an average of 5.2 years because breast cancer risk exceeded the safety boundary and overall risks outweighed benefits. Hazard ratios were 1.29 for coronary heart disease, 1.26 for breast cancer, 1.41 for stroke and 2.13 for pulmonary embolism, with fewer colorectal cancers (0.63) and hip fractures (0.66). In absolute terms, that's 7 more heart events, 8 more strokes, 8 more clots in the lung and 8 more breast cancers per 10,000 women per year, against 6 fewer colorectal cancers and 5 fewer hip fractures {C("rossouw02")}.</p>
+<p>The 2013 follow-up pooled both WHI hormone trials (27,347 women). With estrogen plus progestin, breast cancer risk stayed elevated over the long run (HR 1.28). With estrogen alone, in women without a uterus, results were more balanced, and cumulative breast cancer risk was lower than with placebo (HR 0.79). Neither regimen changed all-cause mortality. For estrogen alone, women aged 50 to 59 had more favorable results than older women. The authors concluded the therapy shouldn't be used for chronic disease prevention, though it is appropriate for symptom management in some women {C("manson13")}.</p>
+<p>A Cochrane review of 22 trials (43,637 women) agrees on the headline: hormone therapy isn't indicated for preventing heart disease or dementia. For women with intolerable symptoms, the authors say to weigh symptom relief against the small absolute risk of short-term use, unless they have contraindications. Big caveat: only about 30% of participants were 50 to 59, the age group most likely to consider it, and no trial focused on perimenopausal women {C("cochrane17")}.</p>
+<h2>Does timing matter?</h2>
+<p>The ELITE trial randomized 643 healthy postmenopausal women to estradiol or placebo, split by time since menopause. After a median of 5 years, a carotid artery thickness measure progressed more slowly on estradiol in women within 6 years of menopause but not in those 10 or more years out. CT scans of heart arteries showed no significant difference in either group {C("hodis16")}. That's a surrogate marker, not heart attacks, so it's a hint about timing, not proof.</p>
+<h2>What the guidelines say</h2>
+<ul><li><strong>The Menopause Society (then called NAMS), 2022:</strong> hormone therapy remains the most effective treatment for hot flashes and genitourinary symptoms and prevents bone loss and fracture. Risks vary by type, route, duration, timing and whether a progestogen is used. For women under 60 or within 10 years of menopause with no contraindications, the benefit-risk balance is favorable for bothersome hot flashes and bone loss. Beyond that, it looks less favorable. Treatment should be individualized and reassessed periodically {C("nams22")}.</li>
+<li><strong>USPSTF, 2022:</strong> recommends <em>against</em> hormone therapy for the primary prevention of chronic conditions in postmenopausal people (grade D), with moderate certainty of no net benefit. That's about prevention in people without symptoms, not treating hot flashes {C("uspstf22")}.</li></ul>
+<h2>Muscle matters here, too</h2>
+<p>A meta-analysis of 12 randomized trials found resistance training improved physical fitness and strength in healthy postmenopausal women. Its effect on bone density and body composition is more debated {C("gonzalez24")}. More in <a href="../lifting/lifting-longevity-evidence.html">our lifting breakdown</a>.</p>
+<h2>The Sun &amp; Steak take</h2>
+<p>Two things are true at once. Hormone therapy is not a longevity or prevention pill, and every major review says so. It is also the most effective treatment for hot flashes, and for many women under 60 or early in menopause the balance looks favorable. Which side you land on depends on your symptoms, age, time since menopause and personal history of clots, breast cancer and heart disease.</p>
+<p>That's a conversation for you and a clinician who knows you. Useful questions to bring: how bad are my symptoms, what are my personal risks, what are my non-hormonal options, and when will we reassess? We don't list doses. Dosing is a decision for you and your clinician.</p>""",
+["womens-health/menstrual-cycle-training-sleep.html","lifting/lifting-longevity-evidence.html","real-food/ultra-processed-food-evidence.html"])
+
 # ------------------------------------------------------------------ HUBS
 HUBS={
  "seed-oils":("Seed oils: the evidence, no spin | Sun & Steak","What seed oils are, how fast they took over the US diet, and what the heart trials really found. Sourced, both sides, no spin.",
@@ -282,7 +361,10 @@ HUBS={
  "testosterone":("Testosterone basics: what moves it | Sun & Steak","What lowers testosterone (sleep, body fat, plastics, low vitamin D), what raises it, and how to get it tested right. Sourced, no dosing.",
   "Testosterone basics without the bro-science: what drags it down, what pushes it back up, and how it's properly measured. No dosing, no TRT sales pitch.",
   [("10–15%","Drop in daytime testosterone after one week of 5-hour nights","leproult11"),("24 studies","Weight loss raised total testosterone in men with obesity","corona13"),("2 tests","Morning fasting total T, repeated to confirm, per Endocrine Society","bhasin18")]),
- "sleep":("Sleep: your most underrated edge | Sun & Steak","How much sleep men need and what short sleep costs: testosterone, hunger hormones and fat loss. The research, sourced.",
+ "womens-health":("Women's health: hormones, cycles, menopause | Sun & Steak","Menstrual cycles, training and sleep, plus perimenopause, menopause and what the evidence says about HRT. Sourced, with the fine print.",
+  "Hormones, cycles, perimenopause and menopause, without the wellness-influencer fog. Here's what the research shows about training, sleep and hormone therapy.",
+  [("78 studies","Reviewed on cycle phase and exercise performance: a trivial effect, low-quality evidence","mcnulty20"),("29.3 days","Mean length of 612,613 ovulatory cycles tracked in an app","bull19"),("7.4 years","Median total duration of frequent hot flashes and night sweats in SWAN","avis15")]),
+ "sleep":("Sleep: your most underrated edge | Sun & Steak","How much sleep adults need and what short sleep costs: testosterone, hunger hormones and fat loss. The research, sourced.",
   "Sleep is free, legal and brutally effective. Skimp on it and the studies show your hormones, hunger and diet all take the hit.",
   [("7+ hours","CDC recommendation for adults 18 to 60","cdc_sleep"),("1 in 3+","US adults who usually sleep less than 7 hours","liu16"),("−55%","Smaller share of weight lost as fat when dieters slept 5.5 vs 8.5 hours","nedeltcheva10")]),
  "lifting":("Lifting: strength is a survival stat | Sun & Steak","Strength training and grip strength are linked to living longer. The research on lifting, longevity and protein, sourced.",
@@ -291,7 +373,7 @@ HUBS={
  "sunlight-vitamin-d":("Sunlight & vitamin D: the real story | Sun & Steak","Sun exposure, vitamin D deficiency and what the vitamin D pill trials showed. The evidence on getting outside, sourced.",
   "The sun got a bad rap. Here's what the data say about sunlight, vitamin D and why the pills haven't lived up to the hype.",
   [("~2×","Death rate in sun avoiders vs the most sun-exposed, Swedish cohort","lindqvist14"),("41.6%","US adults deficient in vitamin D","forrest11"),("25,871","Adults in VITAL, where vitamin D pills didn't cut cancer or major heart events","manson19")]),
- "lab-tests":("Lab tests to ask your doctor about | Sun & Steak","The lab tests men should ask their doctor about: testosterone done right, apoB, Lp(a) and A1C, with what guidelines say. Sourced.",
+ "lab-tests":("Lab tests to ask your doctor about | Sun & Steak","The lab tests worth asking your doctor about: testosterone done right, apoB, Lp(a) and A1C, with what guidelines say. Sourced.",
   "Your annual checkup might be missing the tests that matter most. Here's what to ask about, and why. Always go over results with your doctor.",
   [("Once","Times to measure Lp(a) in adulthood, at minimum, per the EAS","kronenberg22"),("3 months","Average blood sugar window an A1C test captures","cdc_a1c"),("Morning","Fasting morning total testosterone is the right first test","bhasin18")]),
  "real-food":("Real food: eat like it matters | Sun & Steak","Ultra-processed food vs real food: the NIH trial, the 45-meta-analysis umbrella review and building plates around protein. Sourced.",
@@ -325,6 +407,17 @@ def reads(root,extra=""):
 def facts_html(facts):
     return '<div class="facts">'+"".join(f'<div class="fact"><b>{_h.escape(n)}</b><p>{_h.escape(t)}</p><a href="{SRC[k][1]}" rel="noopener">{_h.escape(short(k))}</a></div>' for n,t,k in facts)+'</div>'
 
+def hub_extra(sec):
+    """Extra cross-links under a hub's own articles (Women's health points to existing guides framed for everyone)."""
+    if sec!="womens-health": return ""
+    cards=(card("peptides","../peptides/semaglutide.html","Semaglutide: the GLP-1 guide","FDA-approved GLP-1 medicine for type 2 diabetes and weight management: trial results, side effects and label facts, sourced.","../",meta="Peptide guide · GLP-1")
+      +card("peptides","../peptides/tirzepatide.html","Tirzepatide: the GLP-1/GIP guide","FDA-approved weekly injection for type 2 diabetes and weight management: how it compares and what the trials showed.","../",meta="Peptide guide · GLP-1")
+      +card("peptides","../glp1-comparison.html","GLP-1 comparison: semaglutide, tirzepatide and more","Side-by-side trial results, side effects and approval status for the GLP-1 drugs, from the sources.","../",meta="Comparison")
+      +art_card("seed-oils/seed-oils-heart-health-evidence.html","../")+art_card("plastics/bpa-phthalates-microplastics.html","../"))
+    return ('<div class="t-body"><h2>More for women, across the site</h2><p>These guides apply to everyone. We point out where the evidence covers women: GLP-1 medicines, seed oils and plastics, with the fine print.</p></div>'
+            '<div class="bleed reveal"><div class="sec-grid reads">'+cards+'</div></div>')
+
+NUMW={9:"Nine",10:"Ten",11:"Eleven",12:"Twelve"}
 LLMS=[]; COUNTS={}; OGC={}
 def add(pages,BASE,ORG,DISC):
     org={"@id":BASE+"/#org"}
@@ -335,7 +428,7 @@ def add(pages,BASE,ORG,DISC):
         body=(head(sec,"../",_h.escape(name),_h.escape(lead),'<a href="../index.html">Home</a> / '+_h.escape(name),[f"{len(arts)} deep dive","Every claim sourced",f"Updated {DATE_H}"])
               +'<div class="bleed">'+chips("../",sec)+'</div>'
               +f'<div class="t-body"><h2>The fast facts</h2>{facts_html(facts)}<h2>Start here</h2></div>'
-              +'<div class="bleed reveal"><div class="sec-grid reads">'+"".join(art_card(p,"../") for p in arts)+'</div></div>'
+              +'<div class="bleed reveal"><div class="sec-grid reads">'+"".join(art_card(p,"../") for p in arts)+'</div></div>'+hub_extra(sec)
               +f'<div class="t-body">{DISC}</div>'
               +'<div class="bleed reveal"><div class="sec-head"><h2>Explore every section</h2></div><div class="sec-grid">'+others+'</div></div>')
         srcs=len({k for *_,k in facts})

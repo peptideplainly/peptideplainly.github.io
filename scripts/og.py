@@ -20,7 +20,7 @@ h1{{font-family:A;font-weight:400;text-transform:uppercase;line-height:1;margin-
 .foot{{margin-top:auto;display:flex;align-items:center;gap:16px;font-size:24px;font-weight:700}}
 .badge{{border:3px solid currentColor;border-radius:999px;padding:5px 18px;font-size:22px;background:#fff}}.url{{margin-left:auto;color:#ffb000}}
 .bar{{position:absolute;left:0;right:0;bottom:0;height:12px;background:linear-gradient(90deg,#ffb000,#ff6b1a 25%,#e01e37 50%,#ff2e93 75%,#7b61ff)}}"""
-LOGO = '<svg viewBox="0 0 40 40" width="56" height="56"><circle cx="14" cy="14" r="8" fill="#ffb000"/><path d="M8 28c0-5 6-8 14-8s12 3 12 7-5 9-13 9S8 33 8 28z" fill="#e01e37"/><path d="M13 29c4 2 11 2 16 0" stroke="#ffd9c7" stroke-width="2" fill="none" stroke-linecap="round"/></svg>'
+LOGO = f'<img src="{_d(ROOT / "img" / "logo" / "ss-logo-192.webp", "image/webp")}" width="64" height="64" style="border-radius:50%">'
 BADGE = {"approved": ("#dcf5e3", "#14532d"), "research": ("#ece9fb", "#3b2a8f"), "supplement": ("#fdf0cf", "#7a3e05")}
 def card(c):
     e = html.escape; n = len(c["title"]); size = 96 if n <= 20 else 80 if n <= 34 else 66 if n <= 50 else 56
@@ -31,14 +31,14 @@ def card(c):
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body style="--c:{c.get('c','#14b8a6')};--ct:{c.get('ct','#111')}">
 <img class="bg" src="{img}"><div class="sh"></div><div class="in"><div class="top">{LOGO}<span>Sun <b>&amp; Steak</b></span></div>
 <p class="k">{e(c["kicker"])}</p><h1 style="font-size:{size}px">{e(c["title"])}</h1><p class="sub">{e(c["sub"])}</p>
-<div class="foot">{b}<span>Men's health, sourced. No BS.</span><span class="url">sunandsteak.com</span></div></div><div class="bar"></div></body></html>"""
+<div class="foot">{b}<span>Wellness for everyone, sourced. No BS.</span><span class="url">sunandsteak.com</span></div></div><div class="bar"></div></body></html>"""
 jobs = []
 cards = json.loads((ROOT / "og" / "cards.json").read_text())
 for path, c in cards.items(): jobs.append((ROOT / "og" / f'{c["card"]}.jpg', {**c, "img": "peptides", "c": "#14b8a6", "ct": "#111"}))
 tc = ROOT / "og" / "topic_cards.json"
 if tc.exists():
     for path, c in json.loads(tc.read_text()).items(): jobs.append((ROOT / "og" / f'{c["card"]}.jpg', c))
-jobs.append((ROOT / "preview.jpg", dict(kicker="Men's wellness, sourced", title="Eat steak. Get sun. Lift heavy.", sub="Seed oils, red meat, plastics, testosterone, sleep, lifting, labs, real food and peptides. A source on every claim.", img="home", c="#ffb000", ct="#111")))
+jobs.append((ROOT / "preview.jpg", dict(kicker="Wellness for everyone, sourced", title="Eat steak. Get sun. Lift heavy.", sub="Seed oils, red meat, plastics, testosterone, women's health, sleep, lifting, labs, real food and peptides. A source on every claim.", img="home", c="#ffb000", ct="#111")))
 with sync_playwright() as p:
     br = p.chromium.launch(); pg = br.new_page(viewport={"width": 1200, "height": 630})
     for out, c in jobs:

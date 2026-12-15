@@ -1,6 +1,6 @@
 """SEO polish: short titles (<=70 chars), trimmed meta descriptions (<=155), JSON-LD for Peptides 101, Glossary, About."""
 TITLE_FIX={
-"index.html":"Sun & Steak: men's wellness, sourced, in plain English",
+"index.html":"Sun & Steak: sourced wellness for everyone, plain English",
 "peptides/index.html":"Peptide guides: semaglutide, retatrutide, BPC-157 & more",
 "peptides/bpc-157.html":"BPC-157: benefits, research & uses | Sun & Steak",
 "peptides/tb-500.html":"TB-500 (thymosin beta-4): benefits & research | Sun & Steak",
@@ -14,7 +14,7 @@ TITLE_FIX={
 }
 DESC_FIX={
 "peptides/index.html":"Compare 21 popular peptides side by side: what each is for, FDA status and how it's taken. Semaglutide, tirzepatide, retatrutide, BPC-157 & more.",
-"index.html":"Seed oils, red meat, plastics, testosterone, sleep, lifting, sunlight, labs, real food and peptides: bold, sourced men's health in plain English.",
+"index.html":"Seed oils, red meat, plastics, testosterone, women's health, sleep, lifting, sunlight, labs, real food and peptides: bold, sourced wellness for everyone.",
 "advertise.html":"Put your brand in front of curious peptide beginners. Sponsor Sun & Steak's guides or Friday newsletter. Sponsored placements are always disclosed.",
 }
 def crumbs(BASE,items):

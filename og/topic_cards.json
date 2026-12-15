@@ -35,6 +35,15 @@
   "c": "#ff6b1a",
   "ct": "#111"
  },
+ "womens-health/index.html": {
+  "card": "ss-womens-health",
+  "kicker": "Women's health",
+  "title": "Women's health: hormones, cycles, menopause",
+  "sub": "Hormones, cycles, perimenopause and menopause, without the wellness-influencer fog. Here's what the research…",
+  "img": "womens",
+  "c": "#c026d3",
+  "ct": "#fff"
+ },
  "sleep/index.html": {
   "card": "ss-sleep",
   "kicker": "Sleep",
@@ -84,7 +93,7 @@
   "card": "ss-seed-oils-seed-oils-heart-health-evidence",
   "kicker": "Seed oils",
   "title": "Seed oils and your heart: the evidence, both sides",
-  "sub": "2 min read · 8 sources",
+  "sub": "3 min read · 9 sources",
   "img": "seed-oils",
   "c": "#f5b700",
   "ct": "#111"
@@ -102,7 +111,7 @@
   "card": "ss-plastics-bpa-phthalates-microplastics",
   "kicker": "Plastics",
   "title": "BPA, phthalates and microplastics: what's in you",
-  "sub": "2 min read · 6 sources",
+  "sub": "2 min read · 8 sources",
   "img": "plastics",
   "c": "#00b4d8",
   "ct": "#111"
@@ -160,5 +169,23 @@
   "img": "real-food",
   "c": "#8ac926",
   "ct": "#111"
+ },
+ "womens-health/menstrual-cycle-training-sleep.html": {
+  "card": "ss-womens-health-menstrual-cycle-training-sleep",
+  "kicker": "Women's health",
+  "title": "Your cycle, training and sleep: what the evidence says",
+  "sub": "3 min read · 8 sources",
+  "img": "womens",
+  "c": "#c026d3",
+  "ct": "#fff"
+ },
+ "womens-health/perimenopause-menopause-hrt-evidence.html": {
+  "card": "ss-womens-health-perimenopause-menopause-hrt-evidence",
+  "kicker": "Women's health",
+  "title": "Perimenopause, menopause and HRT: what the evidence says",
+  "sub": "5 min read · 12 sources",
+  "img": "womens",
+  "c": "#c026d3",
+  "ct": "#fff"
  }
 }

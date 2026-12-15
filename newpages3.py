@@ -71,7 +71,7 @@ def guide(BASE,ORG,DISC):
 <li><a href="peptides/tirzepatide.html" data-goatcounter-click="next-cb-tirz"><strong>Tirzepatide guide</strong><span>Mounjaro and Zepbound: the dual agonist explained.</span></a></li>
 <li><a href="{CALC}" data-goatcounter-click="next-cb-calc"><strong>Peptide reconstitution calculator</strong><span>The vial math for your prescribed dose.</span></a></li>
 <li><a href="semaglutide-vs-tirzepatide.html" data-goatcounter-click="next-cb-vs"><strong>Semaglutide vs tirzepatide</strong><span>Who won the head-to-head, and where retatrutide fits.</span></a></li>
-<li><a href="{SUB}" data-goatcounter-click="next-cb-signup" rel="noopener"><strong>Get the Friday email</strong><span>Men's health research, sourced, free, in five minutes.</span></a></li></ul></nav>
+<li><a href="{SUB}" data-goatcounter-click="next-cb-signup" rel="noopener"><strong>Get the Friday email</strong><span>Wellness research for everyone, sourced, free, in five minutes.</span></a></li></ul></nav>
 {signup("signup-cb")}
 <h2 id="faq">Compounded vs brand FAQ</h2>{faqh(CB_FAQ)}{DISC}</article>'''
     t="Compounded or brand-name semaglutide & tirzepatide? How to tell"

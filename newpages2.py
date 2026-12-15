@@ -134,7 +134,7 @@ def calc_callout(kind,R,tag):
     txt="turns any vial's mg + water into mg/mL, mL and U-100 units. Plug in your own numbers. Math only."
     return f'<div class="calc-callout"><p><strong>🧮 Free tool:</strong> our <a href="{R}{CALC}" data-goatcounter-click="calc-callout-{tag}">peptide reconstitution calculator</a> {txt}</p></div>'
 def strip(tag):
-    return f'<div class="atf-signup"><p><strong>The Friday email.</strong> Men\'s health research, sourced, in five minutes. Free.</p><a class="btn" href="{SUB}" data-goatcounter-click="signup-atf-{tag}" rel="noopener">Get it free</a></div>'
+    return f'<div class="atf-signup"><p><strong>The Friday email.</strong> Wellness research for everyone, sourced, in five minutes. Free.</p><a class="btn" href="{SUB}" data-goatcounter-click="signup-atf-{tag}" rel="noopener">Get it free</a></div>'
 
 def add(pages,BASE,ORG,DISC,NOTE,X,ROWS):
     pages[VS]=vs(BASE,ORG,DISC,ROWS)
