@@ -74,7 +74,7 @@ def add(pages,BASE,ORG,DISC):
         k=f"peptides/{s}.html"; v=list(pages[k])
         m=re.search(r'(<span class="fine">Checked against[^<]*</span>)',v[2])
         if not m: continue
-        v[2]=v[2].replace(m.group(1),m.group(1)+f'<br><span class="fine">Status last checked {c} · <a href="../{P}#{s}-{i}" data-goatcounter-click="status-{s}">FDA status tracker</a></span>',1); pages[k]=tuple(v)
+        v[2]=v[2].replace(m.group(1),m.group(1)+f'<br><span class="fine">Status last checked {c} · <a href="../{P}#{ROWS[i][0]}-{i}" data-goatcounter-click="status-{s}">FDA status tracker</a></span>',1); pages[k]=tuple(v)
     from newpages2 import sub
     sub(pages,"fda-approved-peptides-list.html",'<h2 id="approved">',f'<p class="calc-callout"><strong>What changed lately?</strong> <a href="{P}">See the FDA status tracker</a>.</p><h2 id="approved">')
     h2='<section class="wide"><h2>Latest guides</h2></section>'
