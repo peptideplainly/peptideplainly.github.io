@@ -128,9 +128,8 @@ def _next_fri():
     return cand
 _nf=_next_fri(); NEXT_TXT=f"Friday, {_nf.strftime('%b')} {_nf.day}" if _nf.weekday()==4 else f"{_nf.strftime('%A, %b')} {_nf.day}"
 PRE_REBRAND_LAST=8  # last issue sent as Peptide Plainly (archive notes it)
-NEXT_TBD=True  # set False (or set NEXT_ISSUE) once the next send date is confirmed
-if NEXT_TBD: NEXT_TXT="coming soon. Subscribe to get it first."
-NEXT_LINE=f'<p class="next-issue"><strong>Next issue:</strong> {NEXT_TXT}</p>'
+# Dec 16 2026 (Bean): no next-issue date or "coming soon" promise; plain subscribe line instead.
+NEXT_LINE='<p class="next-issue"><a href="https://peptideplainly.beehiiv.com/subscribe" rel="noopener">Get the weekly issue</a></p>'
 if CUR:
     _body=_md.markdown(CUR["md"],extensions=["extra","nl2br"])
     _body=_r2.sub(r"<h1>.*?</h1>","",_body,count=1,flags=_r2.S)
@@ -398,7 +397,27 @@ urls=[u for u,v in pages.items() if not (len(v)>5 and v[5]=="noindex")]+["about.
 INDEXNOW_KEY="9a85cb3b2d8f745f25610a7da0dbad98"
 (P/f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
 (P/"robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
-ab=(P/"about_body.html").read_text().replace("{N}",str(len(PEP)))
+# About page body (Dec 16 2026: moved here from about_body.html so the fragment is no longer served publicly)
+ABOUT_BODY="""<article class="issue"><h1>About Sun &amp; Steak</h1>
+<p class="lead">Wellness for everyone, sourced. No BS. Sun &amp; Steak is a new-age wellness site and free Friday newsletter for everyone, covering seed oils, red meat, endocrine disruptors and plastics, testosterone, women&#39;s health (hormones, cycles, perimenopause and menopause), sleep, lifting, sunlight and vitamin D, lab tests and real food, plus a library of {N} peptide research guides.</p>
+<p>Health advice is full of loud voices. We read the studies, say what they found and how strong the evidence is, and link the source behind every claim. When a result comes from a small study, an animal study or cells in a lab, we say so.</p>
+<h2>Formerly Peptide Plainly</h2><p>Sun &amp; Steak used to be Peptide Plainly. Every peptide guide we published is still here, at the same address, in our <a href="peptides/index.html">Peptides section</a>, and old peptideplainly.com links point to the same page here.</p>
+<h2>How we work</h2><ul>
+<li><strong>Sourced or it doesn&#39;t run.</strong> Every claim links to the study, label or official source behind it. We never add findings that aren&#39;t in the source.</li>
+<li><strong>Animal studies labeled.</strong> Mice, rats and lab cells are not people, and we say which one a result comes from.</li>
+<li><strong>No personal dosing advice.</strong> We explain the research. Decisions about your health belong with you and a licensed clinician.</li></ul>
+<h2>Peptides: how we&#39;re different</h2><ul>
+<li><strong>Status, dated.</strong> Every guide shows when its FDA status was last checked, and our <a href="peptide-fda-status-tracker.html">FDA status tracker</a> logs each change with its source.</li>
+<li><strong>Enforcement, quoted.</strong> We track <a href="peptide-recalls-and-fda-warning-letters.html">FDA warning letters to peptide sellers</a> word for word, linked to fda.gov.</li>
+
+<li><strong>Every study labeled.</strong> We say when a result comes from a small study, an animal study or lab cells, and every guide card shows how many sources it cites.</li></ul>
+<h2>How we write summaries</h2><p>Newsletter summaries are based on the published abstract, and every one links to the original paper. We never add findings that aren't in the source.</p>
+<h2>How we work with sponsors</h2><p>Sponsored content is always labeled, and sponsors never change what our guides say. See <a href="advertise.html">Advertise</a>.</p>
+<h2 id="disclaimer">Medical disclaimer</h2>
+<blockquote><p><strong>Not medical advice.</strong> Education only. We never give personal dosing guidance: for FDA-approved drugs we summarize the official label, and research-only compounds are sold for research, not human use. Summaries may contain errors, so check the original paper and talk to a licensed clinician before making health decisions.</p></blockquote>
+</article>
+"""
+ab=ABOUT_BODY.replace("{N}",str(len(PEP)))
 (P/"about.html").write_text(page("about.html","About Sun & Steak + medical disclaimer","About Sun & Steak: sourced wellness and peptide research for everyone, in plain English, how we work, and our full medical disclaimer.",ab,seo.about_schema(BASE,ORG)))
 
 LL=["# Sun & Steak","","> New-age wellness for everyone, sourced and in plain English: seed oils, red meat, endocrine disruptors and plastics, testosterone, women's health (hormones, cycles, perimenopause and menopause), sleep, lifting, sunlight and vitamin D, lab tests and real food, plus a peptide research library (formerly Peptide Plainly) and a free newsletter every Friday. Every claim links to PubMed or official FDA/WADA sources. Education only, not medical advice. We never give doses for research-only peptides; for FDA-approved drugs we summarize the official label and note that the prescriber sets the dose.","","## Start here",f"- [Peptides 101]({BASE}/peptides-101.html): what peptides are, approved vs research-only, reading studies",f"- [Why is peptide info so confusing?]({BASE}/why-peptide-info-is-confusing.html)",f"- [Glossary]({BASE}/glossary.html)","","## Peptide guides (why people are excited, quick facts, evidence, FAQ)"]
@@ -406,6 +425,6 @@ LL[LL.index("## Start here"):LL.index("## Start here")]=["## Sun & Steak section
 LL[LL.index("## Start here"):LL.index("## Start here")]=["## Featured: the GLP-1 weight-loss guides","Our most popular guides. Retatrutide is the hottest one right now."]+[f"- [{glp1cmp.TITLE}]({BASE}/glp1-comparison.html): {glp1cmp.DESC}"]+[f"- [{GLP1_TITLE[s]}]({BASE}/peptides/{s}.html): {X[s]['badge'][1]}. {PEP[s][1]}" for s in GLP1]+[""]
 for slug,(name,desc,*_) in PEP.items(): LL.append(f"- [{X[slug]['h1']}]({BASE}/peptides/{slug}.html): {X[slug]['badge'][1]}. {desc}")
 LL+=["","## More guides"]+[f"- [{t}]({BASE}/{u}): {d}" for t,u,d in newpages.LLMS+newpages2.LLMS+compounded.LLMS+fdalist.LLMS+news4.LLMS+tracker.LLMS+_wl.LLMS]
-LL+=["","## Newsletter (free, every Friday)"]+([f"- [Latest issue]({BASE}/newsletter.html): Issue #{CUR['n']}, week of {CUR['date']}"]+([f"- Next issue: {NEXT_TXT}"] if NEXT_TXT else []) if CUR else [])+["- Subscribe: https://peptideplainly.beehiiv.com/subscribe","",f"## About\n- [About & medical disclaimer]({BASE}/about.html)",f"- [Advertise with us]({BASE}/advertise.html): sponsor the guides or the Friday newsletter (always labeled Sponsored)"]
+LL+=["","## Newsletter (free, every Friday)"]+([f"- [Latest issue]({BASE}/newsletter.html): Issue #{CUR['n']}, week of {CUR['date']}"]+["- Get the weekly issue"] if CUR else [])+["- Subscribe: https://peptideplainly.beehiiv.com/subscribe","",f"## About\n- [About & medical disclaimer]({BASE}/about.html)",f"- [Advertise with us]({BASE}/advertise.html): sponsor the guides or the Friday newsletter (always labeled Sponsored)"]
 (P/"llms.txt").write_text(__import__("nodose").fix_text("\n".join(LL)+"\n"))
 retire.check(P)  # no page may link to a retired URL

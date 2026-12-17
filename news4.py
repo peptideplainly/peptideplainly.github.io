@@ -129,7 +129,7 @@ def bpc(BASE,ORG,DISC):
 <h2 id="for">Who wants it: telehealth</h2>
 <p>Telehealth company <strong>Hims &amp; Hers</strong> has said it plans to offer peptides if regulations permit ({a(REU,"Reuters")}). Peptides have also been promoted by HHS Secretary Robert F. Kennedy Jr. ({a(REU,"Reuters")}).</p>
 <h2 id="next">What happens next</h2>
-<p>Comments close Nov 13, 2026. HHS can revisit the policy at any time, and FDA's future rulemakings "may propose" adding some or all of the six to the 503A bulks list. We track changes on our <a href="peptide-fda-status-tracker.html">FDA status tracker</a>.</p>
+<p>Comments closed Nov 13, 2026. HHS can revisit the policy at any time, and FDA's future rulemakings "may propose" adding some or all of the six to the 503A bulks list. We track changes on our <a href="peptide-fda-status-tracker.html">FDA status tracker</a>.</p>
 <p class="safety-line"><strong>Not FDA-approved; sold for research only.</strong> Known risks: not well studied in people (mostly animal studies); FDA cites immunogenicity, impurity and limited-safety-data concerns ({a(SAFE,"FDA")}).</p>
 {nav([("peptides/bpc-157.html","bpc","BPC-157 guide","The research, plainly."),("peptides/bpc-157-tb-500-stack.html","stack","BPC-157 + TB-500 stack","What the 'Wolverine' stack research says."),(FDAL,"fda","FDA-approved peptides list","Approved, compoundable or research-only?"),(NSWP,"nsw","NSW peptide ER surge","5 visits a month to 217.")],"bpcpol")}
 {signup("signup-bpcpol")}
@@ -163,6 +163,6 @@ def wire(pages):
     for s in ("retatrutide-side-effects","retatrutide-fda-approval-status"):
         sub(pages,f"peptides/{s}.html",D,co(f'<strong>New:</strong> NSW Health counted 1,180 peptide-linked ER visits, with retatrutide mentioned in 833. <a href="../{NSWP}" data-goatcounter-click="{s}-to-nsw">See the numbers</a>.'))
 LLMS=[("NSW peptide ER surge",NSWP,"NSW Health surveillance: 1,180 ED presentations mentioning unapproved peptides (Jul 2025–Sep 2026), retatrutide in 833, with caveats and sources."),
-      ("BPC-157 and the HHS peptide policy",BPCP,"HHS's 503A peptide enforcement-discretion policy (FR doc 2026-22192, docket HHS-OASH-2026-0496): cleared OIRA Oct 27, published Oct 30, 2026 (91 FR 68526); covers BPC-157, epitalon, KPV, MOTS-c, semax, TB-500 (Appendix A); comments close Nov 13, 2026; who it covers, what it doesn't do.")]
+      ("BPC-157 and the HHS peptide policy",BPCP,"HHS's 503A peptide enforcement-discretion policy (FR doc 2026-22192, docket HHS-OASH-2026-0496): cleared OIRA Oct 27, published Oct 30, 2026 (91 FR 68526); covers BPC-157, epitalon, KPV, MOTS-c, semax, TB-500 (Appendix A); comments closed Nov 13, 2026; who it covers, what it doesn't do.")]
 CARDS={NSWP:dict(card="nsw-peptide-surge",kicker="News · Australia",title="Peptide ER visits: 5 a month to 217",sub="NSW Health data: retatrutide mentioned in 833 of 1,180.",badge="",badge_t="",hot=True),
        BPCP:dict(card="bpc-157-policy",kicker="News · FDA",title="BPC-157 and the HHS peptide policy",sub="Published Oct 30: six peptides. What it does and doesn't do.",badge="",badge_t="",hot=True)}
