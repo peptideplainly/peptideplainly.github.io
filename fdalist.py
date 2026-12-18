@@ -88,7 +88,7 @@ def page(BASE,ORG,DISC):
 {signup("signup-fda")}
 {share()}
 <h2 id="faq">FDA status FAQ</h2>{faqh(FAQ)}{DISC}</article>'''
-    t="FDA-approved peptides list: approved, compounded or research-only?"
+    t="Peptides: FDA-approved, compounded or research-only?"
     d="Which peptides are FDA-approved, which can be compounded and which are research-only? Semaglutide to BPC-157, with an FDA source for every row."
     schema=[ORG,{"@type":"MedicalWebPage","name":t,"description":d,"url":URL,"inLanguage":"en","lastReviewed":"2026-10-19","publisher":{"@id":BASE+"/#org"},
         "citation":[{"@type":"WebPage","name":"503A bulk drug substance categories","url":CAT},{"@type":"WebPage","name":"Certain bulk drug substances for use in compounding that may present significant safety risks","url":SAFE},{"@type":"WebPage","name":"Notice to Compounders: Changes that affect compounding as of March 23, 2020","url":BIO},{"@type":"WebPage","name":"RIN 0910-ZD94 at OIRA","url":RIN}]},
